@@ -1,0 +1,26 @@
+# Android 16KB 页对齐（targetSdk 35+ / Google Play 16KB 页设备要求）
+# NDK r27 linker 默认 LOAD 对齐 4KB；审查（2026-12-02）发现 .so 为 0x1000，此配置提到 0x10000。
+[target.aarch64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]
+
+[target.armv7-linux-androideabi]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384"]
+
+# R-20261203-003：Windows 测试 exe 补 Common-Controls v6 manifest。
+# 背景：tauri_build::build() 只给 bins 嵌 manifest（tauri-winres resource.lib），
+# cargo test 产出的测试 exe（lib 单测 harness 等）无该声明 → loader 以
+# comctl32 5.82 解析 TaskDialogIndirect 静态导入 → 启动即 0xC0000139。
+# 机制取舍（均经实测）：
+# - build script rustc-link-arg-tests 只按 target kind=Test 匹配，不覆盖 lib
+#   内嵌单测（cargo#10937）→ 已在 src-tauri/build.rs 用于 tests/ 目标；
+# - config rustflags /MANIFESTINPUT 会波及所有第三方 crate 的 build script
+#   链接（其 cwd=各 crate 源码目录，相对路径解析失败 → LNK1327）→ 弃用；
+# - 最终方案 = [target.'cfg(windows)'] runner：执行期由 test-runner.ps1 对
+#   无嵌入 manifest 的测试 exe 写外部 <exe>.manifest 再启动（Windows loader
+#   对无嵌入 manifest 的 exe 自动读取同级 <exe>.manifest），编译产物零改动，
+#   已嵌 manifest 的 bins / cargo run 直通不受影响。
+# runner 解析链：cargo 对第一词含路径分隔符的 runner 按 config 值定义目录
+# （ConfigRelativePath::resolve_program）解析 → .cargo/test-runner.cmd
+# （%~dp0 自定位）→ pwsh -File 同目录 test-runner.ps1。
+[target.'cfg(windows)']
+runner = ".cargo/test-runner.cmd"

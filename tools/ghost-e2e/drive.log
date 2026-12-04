@@ -1,0 +1,12 @@
+19:31:51.653 native window L=597 T=320 W=1366 H=800 scale=(1,1)
+19:32:05.731 phase=load done
+19:32:05.736 phase=win-notepad start
+19:32:08.620 phase=win-notepad keys sent
+19:32:13.676 phase=win-notepad done
+19:32:13.680 phase=drag start
+19:32:15.150 phase=drag done
+19:32:18.156 phase=hover start
+19:32:21.009 phase=hover done
+19:32:23.026 phase=cursor start
+19:32:25.303 phase=cursor done
+19:32:25.309 ALL PHASES COMPLETE

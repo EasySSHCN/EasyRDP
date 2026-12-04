@@ -1,0 +1,6 @@
+sec=1 frames=1 saved=1 screen=1 avgfps=0.9 size=14745640
+sec=2 frames=2 saved=2 screen=2 avgfps=0.9 size=29491280
+sec=3 frames=3 saved=3 screen=3 avgfps=0.9 size=44236920
+sec=4 frames=4 saved=4 screen=4 avgfps=0.9 size=58982560
+sec=5 frames=5 saved=5 screen=5 avgfps=0.9 size=73728200
+done frames=5 saved=5 screen=5 avgfps=0.8 bin=tools\ghost-e2e\smoke\capture.bin
