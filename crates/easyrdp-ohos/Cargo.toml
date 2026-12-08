@@ -1,0 +1,36 @@
+[package]
+name = "easyrdp-ohos"
+version = "0.1.0"
+edition = "2021"
+description = "EasyRDP HarmonyOS/OpenHarmony NAPI native bridge (FreeRDP engine over Node-API/ArkTS)"
+
+# 独立 crate：不加入任何上游 workspace（easyrdp-client workspace / client-poc
+# workspace 均不涉及）。空 [workspace] 表 = 声明独立。
+# 2026-12-03 补丁已全部合入产品源码（musl cuserid 守卫、winsock 空桩、
+# register_static_addin_provider 全平台统一、OHOS legacy provider），
+# easyrdp-rdp/easyrdp-core 已切回产品路径（POC 副本仅保留构建产物引用）。
+[workspace]
+
+[lib]
+name = "easyrdp_napi"
+# cdylib = libeasyrdp_napi.so，ArkTS `import xxx from 'libeasyrdp_napi.so'` 加载
+crate-type = ["cdylib"]
+
+[dependencies]
+# OpenHarmony Node-API 绑定（napi-rs ohos 适配 fork，EasySSH H2 已模拟器验证）
+napi-ohos = { version = "1", features = ["napi8"] }
+napi-derive-ohos = "1"
+# FreeRDP 引擎（真实引擎 crate，native feature 链接静态 FreeRDP/OpenSSL）
+easyrdp-rdp = { path = "B:/Users/ZhenAn/Documents/deepseek-harness/default-workspace/EasyRDP/easyrdp-client/crates/EasyRDP-rdp", features = ["native"] }
+# SessionProfile/Resolution/Redirect 构造（引擎 API 的 profile 类型）
+easyrdp-core = { path = "B:/Users/ZhenAn/Documents/deepseek-harness/default-workspace/EasyRDP/easyrdp-client/crates/EasyRDP-core" }
+# Delta 脏矩形 BGRA -> JPEG（与引擎 frame_jpeg.rs 同款依赖/用法）
+jpeg-encoder = { version = "0.6", features = ["simd"] }
+# TSFN 帧通道 base64（EasySSH H2 同款 String 协议，ArkTS 端 util.Base64 解码）
+base64 = "0.22"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

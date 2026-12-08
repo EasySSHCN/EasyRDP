@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "EasyRDP main module (HarmonyOS shell, H1 stage 1)"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "EasyRDP entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "EasyRDP"
+    },
+    {
+      "name": "pasteboard_reason",
+      "value": "读取剪贴板内容,用于向远程桌面粘贴发送文本 (Read clipboard to paste text into the remote desktop)"
+    }
+  ]
+}

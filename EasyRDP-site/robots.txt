@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /gw-admin.html
+Disallow: /api/
+Disallow: /.backup/
+Disallow: /*.bak*
+
+Sitemap: https://easyrdp.cn/sitemap.xml
