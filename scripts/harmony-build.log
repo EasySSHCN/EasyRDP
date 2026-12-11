@@ -1,0 +1,132 @@
+﻿2026-12-03 20:05:41 ==== build-harmony 开始 OutDir=C:\Users\ZhenAn\AppData\Local\Temp\easyrdp-hap-test ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=False
+2026-12-03 20:05:41 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-03 20:05:41 hvigorw: C:\Program Files\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat
+> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateMetadata...  [39m
+> hvigor [32mFinished :entry:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MergeProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CreateBuildProfile...  [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgContextInfo... after 22 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgSdkInfo...  [39m
+> hvigor [32mFinished :entry:default@ProcessIntegratedHsp... after 3 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MakePackInfo...  [39m
+> hvigor [32mFinished :entry:default@SyscapTransform... after 43 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessRouterMap...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessShareConfig...  [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 3 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithNinja... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateLoaderJson...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileArkTS...  [39m
+> hvigor [32mFinished :entry:default@BuildJS... after 5 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@CacheNativeLibs...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgModuleJson...  [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@PackageHap...  [39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 20 ms [39m
+> hvigor [33mWARN: A configuration with the same name 'default' exists in sign-config.json5. The configuration in sign-config.json5 takes precedence.[39m
+> hvigor [32mUP-TO-DATE :entry:default@SignHap...  [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 3 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 5 s 780 ms [39m
+
+33 tasks in total: 14 executed, 19 up-to-date
+2026-12-03 20:05:49 hvigorw assembleHap exit=0
+2026-12-03 20:05:50 OK 产物=C:\Users\ZhenAn\AppData\Local\Temp\easyrdp-hap-test\EasyRDP-0.6.3-harmony.hap size=16700321 sha256=ec16c5e4adb9b66f7363cc68b41084e3709d2480f7ed5d036289c5a44595fcd1 elapsed=9s
+2026-12-03 20:06:03 ==== build-harmony 开始 OutDir=C:\Users\ZhenAn\AppData\Local\Temp\easyrdp-hap-test ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-03 20:06:04 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-03 20:06:04 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-03 20:06:04 OK 产物=C:\Users\ZhenAn\AppData\Local\Temp\easyrdp-hap-test\EasyRDP-0.6.3-harmony.hap size=16700321 sha256=ec16c5e4adb9b66f7363cc68b41084e3709d2480f7ed5d036289c5a44595fcd1 elapsed=1s
+2026-12-03 20:06:21 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=False
+2026-12-03 20:06:21 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-03 20:06:21 hvigorw: C:\Program Files\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat
+> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateMetadata...  [39m
+> hvigor [32mFinished :entry:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MergeProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CreateBuildProfile...  [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgContextInfo... after 15 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgSdkInfo...  [39m
+> hvigor [32mFinished :entry:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MakePackInfo...  [39m
+> hvigor [32mFinished :entry:default@SyscapTransform... after 18 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessRouterMap...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessShareConfig...  [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 2 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateLoaderJson...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileArkTS...  [39m
+> hvigor [32mFinished :entry:default@BuildJS... after 5 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@CacheNativeLibs...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgModuleJson...  [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 2 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@PackageHap...  [39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 19 ms [39m
+> hvigor [33mWARN: A configuration with the same name 'default' exists in sign-config.json5. The configuration in sign-config.json5 takes precedence.[39m
+> hvigor [32mUP-TO-DATE :entry:default@SignHap...  [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 3 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 4 s 688 ms [39m
+
+33 tasks in total: 14 executed, 19 up-to-date
+2026-12-03 20:06:28 hvigorw assembleHap exit=0
+2026-12-03 20:06:28 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.3-harmony.hap size=16700321 sha256=ec16c5e4adb9b66f7363cc68b41084e3709d2480f7ed5d036289c5a44595fcd1 elapsed=8s
+2026-12-04 12:32:11 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-04 12:32:11 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-04 12:32:11 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-04 12:32:12 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.3-harmony.hap size=16455940 sha256=20bf838235c37fb91cd9e21079232bf237cbf71ea18c10b9963e14171a74a75e elapsed=1s
+2026-12-04 13:08:56 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-04 13:08:56 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-04 13:08:56 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-04 13:08:56 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.3-harmony.hap size=16455940 sha256=20bf838235c37fb91cd9e21079232bf237cbf71ea18c10b9963e14171a74a75e elapsed=1s
+2026-12-04 13:12:02 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-04 13:12:02 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-04 13:12:02 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-04 13:12:02 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.3-harmony.hap size=16455940 sha256=20bf838235c37fb91cd9e21079232bf237cbf71ea18c10b9963e14171a74a75e elapsed=1s
+2026-12-04 13:14:21 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-04 13:14:21 版本来源 app.json5: versionName=0.6.3 versionCode=60300（versionCode 只读，勿动）
+2026-12-04 13:14:21 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-04 13:14:21 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.3-harmony.hap size=16455940 sha256=20bf838235c37fb91cd9e21079232bf237cbf71ea18c10b9963e14171a74a75e elapsed=1s
+2026-12-08 11:38:51 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-08 11:38:52 版本来源 app.json5: versionName=0.6.5 versionCode=60500（versionCode 只读，勿动）
+2026-12-08 11:38:52 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-08 11:38:52 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.5-harmony.hap size=16704418 sha256=f7c1eba000a88d7b00288aa3f5f59c40fa1874880ab19204d3bf9da81ffe33fa elapsed=1s
+2026-12-09 11:28:25 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=False
+2026-12-09 11:28:26 版本来源 app.json5: versionName=0.6.6 versionCode=60600（versionCode 只读，勿动）
+2026-12-09 11:28:26 hvigorw: C:\Program Files\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat
+2026-12-09 11:29:52 FAIL hvigorw assembleHap exit=1（详见 B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\scripts\harmony-build.log 尾部）
+2026-12-10 20:06:53 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-10 20:06:53 版本来源 app.json5: versionName=0.6.7 versionCode=60700（versionCode 只读，勿动）
+2026-12-10 20:06:53 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-10 20:06:54 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.7-harmony.hap size=17983323 sha256=6d807da1c6b3b3cd835637069d9af7e68a41805037cb1dcc188e7162461e9d82 elapsed=1s
+2026-12-10 20:09:20 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-10 20:09:20 版本来源 app.json5: versionName=0.6.7 versionCode=60700（versionCode 只读，勿动）
+2026-12-10 20:09:20 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-10 20:09:21 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.7-harmony.hap size=17983323 sha256=6d807da1c6b3b3cd835637069d9af7e68a41805037cb1dcc188e7162461e9d82 elapsed=1s
+2026-12-11 10:59:41 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-11 10:59:42 版本来源 app.json5: versionName=0.6.7 versionCode=60700（versionCode 只读，勿动）
+2026-12-11 10:59:42 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-11 10:59:49 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.7-harmony.hap size=18016858 sha256=cdfc257ac19a071cffb4589e71fc59613400f6014e32b81ae1e91038b79c71de elapsed=8s
+2026-12-11 14:29:54 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-11 14:29:54 版本来源 app.json5: versionName=0.6.8 versionCode=60800（versionCode 只读，勿动）
+2026-12-11 14:29:54 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-11 14:29:55 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.8-harmony.hap size=18051123 sha256=8c2881f15a7cc6cf947def9966e86dfea3b84fb3fd9f13ef2835f47c10684dde elapsed=1s
+2026-12-11 14:43:09 ==== build-harmony 开始 OutDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony ProjectDir=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\harmony SkipBuild=True
+2026-12-11 14:43:10 版本来源 app.json5: versionName=0.6.8 versionCode=60800（versionCode 只读，勿动）
+2026-12-11 14:43:10 SkipBuild=1 跳过 hvigorw，复用已有产物
+2026-12-11 14:43:13 OK 产物=B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\网站端\current\产物\harmony\EasyRDP-0.6.8-harmony.hap size=18051123 sha256=8c2881f15a7cc6cf947def9966e86dfea3b84fb3fd9f13ef2835f47c10684dde elapsed=4s

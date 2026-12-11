@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <!--
+        EasyRDP 测试目标专用 manifest（R-20261203-003）。
+        背景：tauri_build::build() 只给 bins 嵌 manifest，cargo test 生成的
+        测试 exe（lib 单测 harness + tests/ 集成测试）没有 Common-Controls v6
+        声明 → loader 以 comctl32 5.82 解析静态导入 TaskDialogIndirect 失败，
+        进程启动即 0xC0000139 STATUS_ENTRYPOINT_NOT_FOUND。
+        本文件由 build.rs 通过 cargo:rustc-link-arg-tests=/MANIFESTINPUT 注入，
+        语义与 tauri bins 的 manifest（Common-Controls v6 依赖声明）兼容。
+    -->
+    <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+        <security>
+            <requestedPrivileges>
+                <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+            </requestedPrivileges>
+        </security>
+    </trustInfo>
+    <dependency>
+        <dependentAssembly>
+            <assemblyIdentity
+                type="win32"
+                name="Microsoft.Windows.Common-Controls"
+                version="6.0.0.0"
+                processorArchitecture="*"
+                publicKeyToken="6595b64144ccf1df"
+                language="*"
+            />
+        </dependentAssembly>
+    </dependency>
+</assembly>

@@ -1,0 +1,10 @@
+# EasyRDP P0：ohos 交叉编译 linker（rustup ohos std 无 self-contained crt，
+# 用 DevEco SDK 的 OHOS clang 驱动链接，解析 musl crt 与静态库）。
+# 静态库 -L/-l 由构建脚本经 CARGO_TARGET_*_RUSTFLAGS 环境变量注入
+#（env 会整体覆盖 config rustflags，故 static-lib flags 不放这里）。
+
+[target.aarch64-unknown-linux-ohos]
+linker = "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/native/llvm/bin/clang.exe"
+
+[target.x86_64-unknown-linux-ohos]
+linker = "C:/Program Files/Huawei/DevEco Studio/sdk/default/openharmony/native/llvm/bin/clang.exe"
