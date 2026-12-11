@@ -1,0 +1,17 @@
+{
+  "signingConfigs": [
+    {
+      "name": "default",
+      "type": "HarmonyOS",
+      "material": {
+        "certpath": "C:\\Users\\ZhenAn\\.ohos\\config\\default_harmony_qe2U5mpWvpGaRjNnLYj2anIcIwzhA01XSfkuMsVFQSM=.cer",
+        "keyAlias": "debugKey",
+        "keyPassword": "0000001A8D7366F7C62C8F7F7028C6A33778698B1353AD7DED2F9A0A49C99CB33BF04002055C3F884A95",
+        "profile": "C:\\Users\\ZhenAn\\.ohos\\config\\default_harmony_qe2U5mpWvpGaRjNnLYj2anIcIwzhA01XSfkuMsVFQSM=.p7b",
+        "signAlg": "SHA256withECDSA",
+        "storeFile": "C:\\Users\\ZhenAn\\.ohos\\config\\default_harmony_qe2U5mpWvpGaRjNnLYj2anIcIwzhA01XSfkuMsVFQSM=.p12",
+        "storePassword": "0000001A3941D74696CCEB24FA822E2BB53A9ED24849C0CA03C02E14FBBE57E6773DA9136B1D019F2869"
+      }
+    }
+  ]
+}

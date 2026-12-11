@@ -1,0 +1,530 @@
+﻿cargo : warning: unused imports: `AuthMethod` and `Redirect`
+所在位置 行:1 字符: 387
++ ... \src-tauri; cargo test --features custom-protocol,native 2>&1 | Out-F ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: unused... and `Redirect`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ --> crates\EasyRDP-core\src\rdp_import.rs:7:22
+  |
+7 | use crate::profile::{AuthMethod, GatewayAuth, GatewayConfig, Redirect, Resolution, SessionProfile};
+  |                      ^^^^^^^^^^                              ^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: method `as_str` is never used
+  --> crates\EasyRDP-core\src\knock.rs:60:8
+   |
+59 | impl KnockProtocol {
+   | ------------------ method in this implementation
+60 |     fn as_str(&self) -> &'static str {
+   |        ^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: easyrdp-rdp@0.6.7: 用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35229 版
+warning: easyrdp-rdp@0.6.7: 版权所有(C) Microsoft Corporation。保留所有权利。
+warning: easyrdp-rdp@0.6.7: 
+warning: `easyrdp-core` (lib) generated 2 warnings (run `cargo fix --lib -p easyrdp-core` to apply 1 suggestion)
+warning: unused imports: `AtomicBool` and `AtomicU32`
+   --> crates\EasyRDP-rdp\src\lib.rs:326:25
+    |
+326 | use std::sync::atomic::{AtomicBool, AtomicU32, AtomicU64, AtomicUsize, Ordering};
+    |                         ^^^^^^^^^^  ^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `mpsc`
+   --> crates\EasyRDP-rdp\src\lib.rs:331:17
+    |
+331 | use std::sync::{mpsc, Mutex, OnceLock};
+    |                 ^^^^
+
+warning: unused import: `std::io::Write as _`
+   --> crates\EasyRDP-rdp\src\lib.rs:376:13
+    |
+376 |         use std::io::Write as _;
+    |             ^^^^^^^^^^^^^^^^^^^
+
+warning: unused doc comment
+   --> crates\EasyRDP-rdp\src\ffi.rs:277:1
+    |
+277 | / /// `freerdp_get_last_error` / `freerdp_get_last_error_string`
+278 | | /// （<freerdp/freerdp.h> 513-515 行，2.11.2 已核实存在；freerdp2-sys
+279 | | /// 0.2.0 未绑定，手写 extern，符号由已链接的 freerdp2.lib 提供）。
+    | |___________________________________________________________________^
+280 | / extern "C" {
+281 | |     fn freerdp_get_last_error(context: *mut sys::rdpContext) -> u32;
+282 | |     fn freerdp_get_last_error_string(error: u32) -> *const ::std::os::raw::c_char;
+283 | | }
+    | |_- rustdoc does not generate documentation for extern blocks
+    |
+    = help: use `//` for a plain comment
+    = note: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused doc comment
+    --> crates\EasyRDP-rdp\src\ffi.rs:3471:1
+     |
+3471 | / /// `freerdp_input_send_synchronize_event`（`<freerdp/input.h>` 103 行，
+3472 | | /// 2.11.2 已核实；freerdp2-sys 0.2.0 未绑定，手写 extern）。
+3473 | | /// 输入前置：ACTIVE 后必须先发一次 sync（toggle 锁定键状态），
+3474 | | /// 否则部分 Windows 服务端忽略后续键盘事件（实测真机键盘无反应根因）。
+     | |_______________________________________________________________________^
+3475 |   #[link(name = "freerdp2")]
+3476 | / extern "C" {
+3477 | |     fn freerdp_input_send_synchronize_event(input: *mut sys::rdpInput, flags: u32) -> i32;
+3478 | | }
+     | |_- rustdoc does not generate documentation for extern blocks
+     |
+     = help: use `//` for a plain comment
+
+warning: variable does not need to be mutable
+   --> crates\EasyRDP-rdp\src\lib.rs:378:13
+    |
+378 |         let mut opened = std::fs::OpenOptions::new()
+    |             ----^^^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `context`
+    --> crates\EasyRDP-rdp\src\ffi.rs:1119:5
+     |
+1119 |     context: *mut sys::CliprdrClientContext,
+     |     ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_context`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: static `DEBUG_LOG_WRITES` is never used
+   --> crates\EasyRDP-rdp\src\lib.rs:333:8
+    |
+333 | static DEBUG_LOG_WRITES: AtomicU64 = AtomicU64::new(0);
+    |        ^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `WHEEL_ROTATION_MASK` is never used
+  --> crates\EasyRDP-rdp\src\ffi.rs:94:7
+   |
+94 | const WHEEL_ROTATION_MASK: u16 = 0x01FF;
+   |       ^^^^^^^^^^^^^^^^^^^
+
+warning: constant `WHEEL_DELTA` is never used
+  --> crates\EasyRDP-rdp\src\ffi.rs:99:7
+   |
+99 | const WHEEL_DELTA: i32 = 120;
+   |       ^^^^^^^^^^^
+
+warning: constant `CF_HDROP` is never used
+   --> crates\EasyRDP-rdp\src\ffi.rs:699:7
+    |
+699 | const CF_HDROP: u32 = 15;
+    |       ^^^^^^^^
+
+warning: field `is_dir` is never read
+    --> crates\EasyRDP-rdp\src\ffi.rs:1439:5
+     |
+1437 | struct RecvFileMeta {
+     |        ------------ field in this struct
+1438 |     name: String,
+1439 |     is_dir: bool,
+     |     ^^^^^^
+
+warning: associated function `plan_settings` is never used
+    --> crates\EasyRDP-rdp\src\ffi.rs:3720:19
+     |
+3626 | impl FreerdpSession {
+     | ------------------- associated function in this implementation
+...
+3720 |     pub(crate) fn plan_settings(profile: &SessionProfile) -> Vec<(String, String)> {
+     |                   ^^^^^^^^^^^^^
+
+warning: function `plan_gateway_overrides` is never used
+    --> crates\EasyRDP-rdp\src\gateway_bridge.rs:1621:15
+     |
+1621 | pub(crate) fn plan_gateway_overrides(gw: &GatewayConfig) -> Vec<(String, String)> {
+     |               ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused `Result` that must be used
+    --> crates\EasyRDP-rdp\src\ffi.rs:1237:9
+     |
+1237 |         cliprdr_respond_data(context, true, &data);
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this `Result` may be an `Err` variant, which should be handled
+     = note: `#[warn(unused_must_use)]` (part of `#[warn(unused)]`) on by default
+help: use `let _ = ...` to ignore the resulting value
+     |
+1237 |         let _ = cliprdr_respond_data(context, true, &data);
+     |         +++++++
+
+warning: unused `Result` that must be used
+    --> crates\EasyRDP-rdp\src\ffi.rs:1242:9
+     |
+1242 |         cliprdr_respond_data(context, true, &[]);
+     |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = note: this `Result` may be an `Err` variant, which should be handled
+help: use `let _ = ...` to ignore the resulting value
+     |
+1242 |         let _ = cliprdr_respond_data(context, true, &[]);
+     |         +++++++
+
+warning: `easyrdp-rdp` (lib) generated 16 warnings (run `cargo fix --lib -p easyrdp-rdp` to apply 5 suggestions)
+   Compiling easyrdp-app v0.6.7 (B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\sr
+c-tauri)
+warning: unused import: `tauri::ipc::Response`
+   --> src-tauri\src\session.rs:152:5
+    |
+152 | use tauri::ipc::Response;
+    |     ^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `windows_sys::Win32::UI::WindowsAndMessaging::PostQuitMessage`
+  --> src-tauri\src\rdp_view_final.rs:26:5
+   |
+26 | use windows_sys::Win32::UI::WindowsAndMessaging::PostQuitMessage;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `TRANSPARENT`
+  --> src-tauri\src\rdp_view_final.rs:31:21
+   |
+31 |     ScreenToClient, TRANSPARENT, BITMAPINFO, BITMAPINFOHEADER, BI_RGB, DEFAULT_GUI_FONT,
+   |                     ^^^^^^^^^^^
+
+warning: unused imports: `DispatchMessageW`, `GetMessageW`, `TranslateMessage`, and `WM_MOVE`
+  --> src-tauri\src\rdp_view_final.rs:43:20
+   |
+43 |     DestroyWindow, DispatchMessageW, GetClientRect, GetForegroundWindow, GetMessageW,
+   |                    ^^^^^^^^^^^^^^^^                                      ^^^^^^^^^^^
+...
+49 |     SWP_NOSIZE, SWP_SHOWWINDOW, TrackPopupMenu, TranslateMessage, TPM_NONOTIFY,
+   |                                                 ^^^^^^^^^^^^^^^^
+50 |     TPM_RETURNCMD, TPM_RIGHTBUTTON, WM_CLOSE, WM_ERASEBKGND, WM_KEYDOWN, WM_KEYUP, WM_LBUTTONDOWN,
+51 |     WM_LBUTTONUP, WM_MBUTTONDOWN, WM_MBUTTONUP, WM_MOUSEMOVE, WM_MOUSEWHEEL, WM_MOVE,
+   |                                                                              ^^^^^^^
+
+warning: unused variable: `dir`
+    --> src-tauri\src\session.rs:1406:15
+     |
+1406 |         Some((dir, files)) => ClipFilesPoll {
+     |               ^^^ help: if this is intentional, prefix it with an underscore: `_dir`
+     |
+     = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src-tauri\src\updater.rs:485:9
+    |
+485 |     let mut resp = agent
+    |         ----^^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> src-tauri\src\rdp_view_final.rs:795:9
+    |
+795 |     let mut bmi = BITMAPINFO {
+    |         ----^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src-tauri\src\rdp_view_final.rs:848:9
+    |
+848 |     let mut flush = |st: &mut (u64, u64, u64, u64, Option<std::time::Instant>)| {
+    |         ----^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> src-tauri\src\rdp_view_final.rs:934:13
+    |
+934 |         let mut bmi = BITMAPINFO {
+    |             ----^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+    --> src-tauri\src\rdp_view_final.rs:1290:9
+     |
+1290 |     let mut bmi = BITMAPINFO {
+     |         ----^^^
+     |         |
+     |         help: remove this `mut`
+
+warning: unnecessary `unsafe` block
+    --> src-tauri\src\rdp_view_final.rs:1670:9
+     |
+1635 |     unsafe {
+     |     ------ because it's nested under this `unsafe` block
+...
+1670 |         unsafe { GetWindowRect(hwnd, &mut wr) };
+     |         ^^^^^^ unnecessary `unsafe` block
+     |
+     = note: `#[warn(unused_unsafe)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `hdc`
+    --> src-tauri\src\rdp_view_final.rs:2037:17
+     |
+2037 |             let hdc = BeginPaint(hwnd, &mut ps);
+     |                 ^^^ help: if this is intentional, prefix it with an underscore: `_hdc`
+
+warning: type `RectPayload` is more private than the item `build_frame_message`
+   --> src-tauri\src\session.rs:588:1
+    |
+588 | / pub fn build_frame_message(
+589 | |     kind: u8,
+590 | |     seq: u64,
+591 | |     width: u32,
+...   |
+594 | |     payload: &[u8],
+595 | | ) -> Vec<u8> {
+    | |____________^ function `build_frame_message` is reachable at visibility `pub`
+    |
+note: but type `RectPayload` is only usable at visibility `pub(self)`
+   --> src-tauri\src\session.rs:537:1
+    |
+537 | struct RectPayload {
+    | ^^^^^^^^^^^^^^^^^^
+    = note: `#[warn(private_interfaces)]` on by default
+
+warning: field `order` is never read
+   --> src-tauri\src\lib.rs:718:5
+    |
+683 | struct SaveArgs {
+    |        -------- field in this struct
+...
+718 |     order: i64,
+    |     ^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: static `PUMP_LAT_SAMPLES` is never used
+  --> src-tauri\src\session.rs:53:8
+   |
+53 | static PUMP_LAT_SAMPLES: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^^^^^^^
+
+warning: struct `CursorPayload` is never constructed
+   --> src-tauri\src\session.rs:547:8
+    |
+547 | struct CursorPayload {
+    |        ^^^^^^^^^^^^^
+
+warning: function `ota_pubkey` is never used
+   --> src-tauri\src\updater.rs:304:4
+    |
+304 | fn ota_pubkey() -> Result<[u8; 32], String> {
+    |    ^^^^^^^^^^
+
+warning: fields `remote_w` and `remote_h` are never read
+  --> src-tauri\src\rdp_view_final.rs:76:5
+   |
+74 | struct ViewEntry {
+   |        --------- fields in this struct
+75 |     hwnd: SendHwnd,
+76 |     remote_w: u32,
+   |     ^^^^^^^^
+77 |     remote_h: u32,
+   |     ^^^^^^^^
+   |
+   = note: `ViewEntry` has derived impls for the traits `Clone` and `Debug`, but these are intentionally ignored during
+ dead code analysis
+
+warning: function `button_of` is never used
+    --> src-tauri\src\rdp_view_final.rs:1437:4
+     |
+1437 | fn button_of(msg: u32) -> (&'static str, bool) {
+     |    ^^^^^^^^^
+
+warning: static `RAW_MOUSE_LOGGED` is never used
+    --> src-tauri\src\rdp_view_final.rs:1891:8
+     |
+1891 | static RAW_MOUSE_LOGGED: std::sync::atomic::AtomicU32 =
+     |        ^^^^^^^^^^^^^^^^
+
+warning: function `DestroyMenu_safe` should have a snake case name
+    --> src-tauri\src\rdp_view_final.rs:1709:4
+     |
+1709 | fn DestroyMenu_safe(menu: *mut core::ffi::c_void) {
+     |    ^^^^^^^^^^^^^^^^ help: convert the identifier to snake case: `destroy_menu_safe`
+     |
+     = note: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: type `session::RectPayload` is more private than the item `session::build_frame_message`
+   --> src-tauri\src\session.rs:588:1
+    |
+588 | / pub fn build_frame_message(
+589 | |     kind: u8,
+590 | |     seq: u64,
+591 | |     width: u32,
+...   |
+594 | |     payload: &[u8],
+595 | | ) -> Vec<u8> {
+    | |____________^ function `session::build_frame_message` is reachable at visibility `pub`
+    |
+note: but type `session::RectPayload` is only usable at visibility `pub(self)`
+   --> src-tauri\src\session.rs:537:1
+    |
+537 | struct RectPayload {
+    | ^^^^^^^^^^^^^^^^^^
+    = note: `#[warn(private_interfaces)]` on by default
+
+warning: `easyrdp-app` (lib test) generated 20 warnings (19 duplicates)
+warning: `easyrdp-app` (lib) generated 21 warnings (run `cargo fix --lib -p easyrdp-app` to apply 11 suggestions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 50.03s
+     Running unittests src\lib.rs (B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\
+target\debug\deps\easyrdp_app_lib-044098bbcd3121dd.exe)
+
+running 94 tests
+test device_info::tests::mem_buckets_match_easyssh ... ok
+test git_sync::tests::pull_report_fields ... ok
+test mobile::tests::share_payload_parses_kotlin_shape ... ok
+test device_info::tests::disk_buckets_match_easyssh ... ok
+test mobile::tests::ack_fail_carries_reason ... ok
+test mobile_export::tests::dr_package_detection ... ok
+test mobile::tests::share_payload_tolerates_missing_optional_fields ... ok
+test mobile::tests::ack_ok_has_no_reason ... ok
+test mobile_export::tests::rdp_payload_joins_multiple_connections_with_separator ... ok
+test mobile_export::tests::sanitize_keeps_only_safe_chars ... ok
+test mobile_export::tests::stage_path_sanitizes_and_blocks_traversal ... ok
+test session::tests::bgra_to_bmp_header_and_size_are_correct ... ok
+test monitors::tests::fullscreen_window_rect_selection_semantics ... ok
+test monitors::tests::enumerate_returns_primary_and_serde_roundtrip ... ok
+test mobile_export::tests::import_stage_writes_text_into_cache_dir ... ok
+test mobile_export::tests::export_payload_never_leaks_plaintext_password ... ok
+test session::tests::bgra_to_bmp_rejects_size_mismatch ... ok
+test session::tests::build_frame_message_layout_is_correct ... ok
+test session::tests::build_led_flags_maps_toggle_combinations ... ok
+test session::tests::forward_input_ignores_unknown_key_codes ... ok
+test session::tests::input_payload_converts_to_engine_event ... ok
+test session::tests::map_point_degenerate_inputs_return_origin ... ok
+test session::tests::map_point_clamps_out_of_range_to_bounds ... ok
+test session::tests::map_point_handles_letterbox_horizontal_bars ... ok
+test session::tests::latest_frame_slot_keeps_only_newest_frame ... ok
+test session::tests::frame_slot_put_take_semantics ... ok
+test session::tests::map_point_identity_when_canvas_matches_remote ... ok
+test session::tests::map_point_no_offset_when_canvas_box_equals_remote ... ok
+test session::tests::forward_input_unicode_stub_reports_unsupported ... ok
+test session::tests::forward_input_delivers_full_gui_path_to_engine ... ok
+test session::tests::frontend_json_payloads_deserialize_to_input_payload ... ok
+test session::tests::map_point_scales_uniform_down ... ok
+test session::tests::multi_frame_concat_roundtrip_mirrors_frontend_parse ... ok
+test session::tests::vk_maps_extended_keys_numpad_and_locks ... ok
+test session::tests::test_pattern_has_exact_bgra_size_and_frames_differ ... ok
+test settings::tests::dr_restore_overwrites_known_keys_and_keeps_local_state ... ok
+test session::tests::resolution_dims_cover_all_variants ... ok
+test session::tests::vk_maps_letters_digits_and_common_keys ... ok
+test settings::tests::defaults_cover_required_keys_and_merge_keeps_new_keys ... ok
+test session::tests::should_emit_respects_interval_and_first_call ... ok
+test shortcuts::tests::dir_expr_for_known_kinds ... ok
+test shortcuts::tests::kind_whitelist_rejects_unknown ... ok
+test shortcuts::tests::ps_quote_escapes_single_quotes ... ok
+test session::tests::vk_returns_none_for_unknown_codes ... ok
+test settings::tests::gateway_fp_key_format_matches_label_convention ... ok
+test shortcuts::tests::stale_check_compares_current_exe_case_insensitively ... ok
+test snapshot::tests::crc32_matches_known_vectors ... ok
+test snapshot::tests::downscale_bgra_produces_exact_size_and_averages ... ok
+test snapshot::tests::png_roundtrip_header_pixels_and_crc ... ok
+test snapshot::tests::encode_png_rejects_short_pixel_buffer ... ok
+test snapshot::tests::fit_thumb_scales_into_box_and_never_upscales ... ok
+test snapshot::tests::snapshot_view_serializes_base64_and_timestamp ... ok
+test snapshot::tests::quota_under_limit_removes_nothing ... ok
+test snapshot::tests::quota_over_limit_deletes_oldest_first ... ok
+test snapshot::tests::should_snapshot_requires_dirty_and_interval ... ok
+test snapshot::tests::write_read_delete_roundtrip ... ok
+test tests::batch_merge_skip_strategy ... ok
+test tests::batch_plan_non_duplicate_is_add ... ok
+test tests::empty_password_keeps_original ... ok
+test tests::connection_view_never_has_password_and_reports_not_ready ... ok
+test tests::batch_merge_keep_both_strategy ... ok
+test tests::export_connections_writes_full_store_copy ... ok
+test tests::connection_view_resolves_group_color ... ok
+test tests::batch_merge_overwrite_strategy_preserves_meta_and_encrypts_password ... ok
+test tests::nonempty_password_overwrites ... ok
+test tests::gateway_legacy_plaintext_store_migrates_on_resave ... ok
+test tests::gateway_credentials_persist_encrypted_and_find_decrypts ... ok
+test tests::import_rejects_bad_entries_but_imports_good_ones ... ok
+test tests::old_json_compat_and_upsert_inherits_meta ... ok
+test tests::persisted_password_is_dpapi_encrypted ... ok
+test tests::replace_groups_validates_and_persists ... ok
+test tests::save_args_advanced_fields_are_optional_camel_case ... ok
+test tests::saved_connection_post_connect_command_backward_compatible ... ok
+test updater::ota_probe_tests::verify_live_manifest_rust_semantics ... ignored
+test tests::template_store_rejects_credential_templates_on_import ... ok
+test updater::ota_probe_tests::canonical_field_order_is_agreed_order ... ok
+test tests::import_connections_merges_skips_conflicts_and_protects_passwords ... ok
+test updater::tests::check_keys_are_deterministic_and_independent_of_feedback ... ok
+test tests::template_store_persists_and_reloads ... ok
+test updater::tests::hkdf_file_keys_match_spec_and_stable ... ok
+test updater::tests::envelope_round_trip ... ok
+test updater::tests::envelope_rejects_stale_ts ... ok
+test tests::template_export_import_roundtrip_and_dedup ... ok
+test updater::tests::master_key_is_32_bytes ... ok
+test updater::tests::ota_multikey_empty_list_fails_closed ... ok
+test tests::update_meta_sets_favorite_order_and_group ... ok
+test updater::tests::ota_pubkey_constant_decodes ... ok
+test updater::tests::ota_pubkeys_decodes_builtin_list ... ok
+test updater::tests::ota_multikey_third_party_rejected ... ok
+test updater::tests::version_compare_anti_downgrade ... ok
+test updater::tests::ota_multikey_invalid_key_skipped ... ok
+test updater::tests::ota_multikey_any_pass ... ok
+test updater::tests::encrypted_file_round_trip ... ok
+test snapshot::tests::build_snapshot_png_respects_size_cap ... ok
+
+test result: ok. 93 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.57s
+
+     Running unittests src\main.rs (B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client
+\target\debug\deps\easyrdp_app-ca239abae522b935.exe)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests\smoke.rs (B:\Users\ZhenAn\Documents\deepseek-harness\default-workspace\EasyRDP\easyrdp-client\target
+\debug\deps\smoke-2bab5cc39dd2c448.exe)
+
+running 3 tests
+test smoke_lib_linkage_frame_encode ... ok
+test smoke_lib_linkage_vk_from_code ... ok
+test smoke_trivial ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+   Doc-tests easyrdp_app_lib
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

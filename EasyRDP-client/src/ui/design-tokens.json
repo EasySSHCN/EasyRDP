@@ -1,0 +1,115 @@
+{
+  "$comment": "EasyRDP 双端共享设计 token（权威源：docs/方案-手机版UI设计.md §4.1~§4.7、§8.3；色彩逐值对齐桌面 easyrdp-client/src/ui/style.css）。本文件是单一事实源：脚本由此生成 CSS 变量（安卓 mobile 皮肤）与 ArkTS 常量（harmony common/design-tokens.ets）。camelCase key 生成 CSS 变量时转 kebab-case（如 accSoft -> --acc-soft）。",
+  "meta": {
+    "name": "easyrdp-design-tokens",
+    "version": "1.0.0",
+    "date": "2026-12-10",
+    "sourceDoc": "docs/方案-手机版UI设计.md",
+    "cssAuthority": "easyrdp-client/src/ui/style.css",
+    "consumers": ["web (Android / Tauri mobile 皮肤)", "harmony (ArkTS design-tokens.ets)"]
+  },
+  "color": {
+    "neutral": {
+      "$doc": "§4.1 中性色板：深浅两套皮肤各自一套，与桌面逐值一致",
+      "dark": {
+        "bg": "#0f1117",
+        "panel": "#171a23",
+        "panel2": "#1e2230",
+        "line": "#2a2f3e",
+        "txt": "#e6e9f0",
+        "sub": "#8b93a7"
+      },
+      "light": {
+        "bg": "#f4f5f8",
+        "panel": "#ffffff",
+        "panel2": "#eef0f4",
+        "line": "#d8dce4",
+        "txt": "#1b2233",
+        "sub": "#5b6472"
+      }
+    },
+    "accent": {
+      "$doc": "§4.2 强调色板三选（a1/a2/a3，与桌面设置项一一对应）：同一色相在深浅皮肤下用不同明度档位（暗色底亮档 / 浅色底深档，浅底对比度 ≥ 4.5:1 WCAG AA）；accSoft = acc 的低透明底（选中高亮等）",
+      "a1": {
+        "dark": { "acc": "#3b82f6", "accSoft": "rgba(59, 130, 246, .15)" },
+        "light": { "acc": "#2563eb", "accSoft": "rgba(37, 99, 235, .12)" },
+        "default": true
+      },
+      "a2": {
+        "dark": { "acc": "#10b981", "accSoft": "rgba(16, 185, 129, .15)" },
+        "light": { "acc": "#059669", "accSoft": "rgba(5, 150, 105, .12)" }
+      },
+      "a3": {
+        "dark": { "acc": "#8b5cf6", "accSoft": "rgba(139, 92, 246, .15)" },
+        "light": { "acc": "#7c3aed", "accSoft": "rgba(124, 58, 214, .12)" }
+      }
+    },
+    "semantic": {
+      "$doc": "§4.3 语义色：深浅皮肤共用",
+      "ok": "#22c55e",
+      "bad": "#ef4444",
+      "warn": "#f59e0b"
+    },
+    "rdpStage": {
+      "$doc": "远程画面区底色：恒黑，不随主题翻转（桌面 R-20261116-011 既定语义）",
+      "value": "#000000"
+    }
+  },
+  "size": {
+    "$doc": "§4.4 移动尺寸 token（单位 dp/vp）",
+    "grid": {
+      "unit": 8,
+      "pageMargin": 16,
+      "cardPadding": { "vertical": 12, "horizontal": 16 }
+    },
+    "radius": {
+      "card": 14,
+      "button": 10,
+      "chip": 999
+    },
+    "touch": {
+      "minTarget": 44,
+      "minGap": 8
+    },
+    "type": {
+      "pageTitle": { "size": 17, "weight": 600 },
+      "cardTitle": { "size": 15, "weight": 600 },
+      "body": { "size": 15, "weight": 400 },
+      "caption": { "size": 13, "weight": 400 },
+      "badge": { "size": 11, "weight": 500 }
+    },
+    "tabBar": {
+      "height": 56,
+      "icon": 24,
+      "label": 11,
+      "$doc": "底部 Tab 高 56 + 手势条安全区；图标 24 + 文字 11"
+    },
+    "safeArea": {
+      "web": "env(safe-area-inset-bottom)",
+      "harmony": "window.getWindowAvoidArea(AvoidAreaType.TYPE_NAVIGATION_INDICATOR)",
+      "$doc": "手势条安全区：Web 用 env()，鸿蒙用 avoidArea"
+    },
+    "icon": {
+      "grid": 24,
+      "stroke": 1.5,
+      "color": "currentColor",
+      "style": "linear"
+    }
+  },
+  "font": {
+    "$doc": "§4.6 字体栈：四语无需内嵌字体（鸿蒙 ko 缺字形时按需注册 Noto Sans KR 子集）",
+    "android": "Roboto, 'Noto Sans CJK SC', 'Noto Sans CJK TC', 'Noto Sans CJK KR', system-ui, sans-serif",
+    "harmonyos": "'HarmonyOS Sans SC', 'HarmonyOS Sans TC', sans-serif",
+    "harmonyosKoreanFallback": "@ohos.font 注册 Noto Sans KR 子集（仅 ko 语言激活时按需加载，控制包体）",
+    "lineHeight": {
+      "cjk": 1.5,
+      "latinKo": "default"
+    }
+  },
+  "textRules": {
+    "$doc": "§4.6②③ 文本长度硬性规则：词条源头预算 + 全局缩字号阶梯（双端同一容器的策略必须一致）",
+    "lengthBudgetChars": { "tab": 12, "button": 16, "menuItem": 24 },
+    "fontShrinkLadder": [15, 13, 12],
+    "minFontSize": 12
+  }
+}

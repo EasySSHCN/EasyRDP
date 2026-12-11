@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "EasyRDP main module (HarmonyOS shell, H1 stage 1)"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "EasyRDP entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "EasyRDP"
+    },
+    {
+      "name": "pasteboard_reason",
+      "value": "读取剪贴板内容，用于向远程桌面粘贴发送文本 (Read clipboard to paste text into the remote desktop)"
+    },
+    {
+      "name": "biometric_reason",
+      "value": "使用指纹或面容校验身份，解锁应用并保护已保存的远程桌面凭据 (Verify your identity with fingerprint or face to unlock EasyRDP and protect saved credentials)"
+    }
+  ]
+}
