@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "cn.easyrdp.client",
+    "vendor": "easyrdp",
+    "versionCode": 70100,
+    "versionName": "0.7.1",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}

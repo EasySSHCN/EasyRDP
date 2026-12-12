@@ -1,0 +1,13 @@
+secrets-vault/
+signing/
+reqpool/
+*.enc
+target/
+dist/
+
+# R-������ƣ�������Կ�ļ��������
+deploy-gateway/keys.php
+deploy-gateway/easyrdp-gateway.exe
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

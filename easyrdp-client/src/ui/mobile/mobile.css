@@ -1,0 +1,878 @@
+/* =========================================================================
+ * EasyRDP 移动端样式（Android / Tauri 2 WebView）
+ * 方案依据：docs/方案-手机版UI设计.md §4（视觉规范）/ §4.4（尺寸 Token）
+ *
+ * 作用域纪律：全部选择器挂在 #mob-root 命名空间下（类名 m- 前缀），
+ * 与桌面 style.css 完全隔离；桌面 DOM 在移动判定下由 boot.js 隐藏
+ * （body.mobile-mode > .titlebar/.layout display:none，见文件底部），
+ * 桌面样式文件零改动。
+ *
+ * token 与桌面 style.css 行 2-22 同源（方案 §4「色彩权威源」），差异：
+ * 浅色皮肤主色调按方案 §4.2 取深一档（对比度 ≥4.5:1），仅移动侧生效。
+ * ========================================================================= */
+
+/* ---- §4.1/4.2/4.3/4.4 token：由 design-tokens.json 单源生成（方案 §8.3）----
+ * tokens.generated.css（scripts/gen-mobile-tokens.mjs 产出；boot.js 在 mobile.css
+ * 之前注入）提供 --m-bg/--m-panel/--m-txt/--m-acc/--m-ok/--m-r-*/--m-pad/--m-tab-h
+ * 等全部 §4 色彩与尺寸变量。本文件只保留不属 §4 通用 token 的布局常量。 */
+#mob-root {
+  --m-thinbar-h: 40px;
+  --m-dock-h: 52px;
+  --m-kbbar-h: 96px;
+  --m-safe-b: env(safe-area-inset-bottom, 0px);
+  --m-safe-t: env(safe-area-inset-top, 0px);
+
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--m-bg);
+  color: var(--m-txt);
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  z-index: 5000;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+/* ---- 浅色皮肤 / 强调色板 a1·a2·a3（含浅色深档）----
+ * 全部由 tokens.generated.css 生成（源 design-tokens.json §4.2 表格逐值），
+ * 复合选择器 html[data-theme="light"][data-theme-accent="a2|a3"] 特异性更高，
+ * 与书写顺序无关；此处不再重复声明，避免双写漂移。 */
+
+/* =========================================================================
+ * 长度适配（方案 §4.7）：.auto-shrink 弹性收缩 + 省略号白名单类
+ * ========================================================================= */
+#mob-root .auto-shrink { flex: 1 1 auto; min-width: 0; min-height: 0; }
+#mob-root .ell { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#mob-root .ell2 {
+  overflow: hidden; text-overflow: ellipsis;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+}
+/* 通用隐藏类（app.js/canvas.js 折叠与临时显隐开关：.m-thinbar/.m-dock 用 .hidden，
+   其余元素用 .m-hidden）—— 此前只有 .hidden 有规则，.m-hidden 未定义导致：
+   ① 画布软键盘条（.m-kbbar，z-index 37 盖住 dock）常驻不可收起；
+   ② 连接列表分组折叠无效；③ 表单自定义分辨率行/进度页重试按钮常显。 */
+#mob-root .m-hidden { display: none !important; }
+
+/* =========================================================================
+ * 页面骨架：顶栏 / 内容区 / 底部 Tab
+ * ========================================================================= */
+/* 页面舞台（app.js: state.pageHost = h("div","m-page-host")）
+ * b12130：舞台必须是**定位 + 定高**的盒子，否则子页的 `height:100%` 无从解析。
+ * 以前这里是无样式 div（高度 0），子页全靠自身 `position:absolute;inset:0` 兜到
+ * #mob-root；两者叠加时"页面高度到底由谁定"就变成实现相关 —— IT14 底栏越界即由此而来。 */
+#mob-root .m-page-host {
+  position: absolute; inset: 0;
+  min-height: 0;
+}
+#mob-root .m-page {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column;
+  /* b12130：高度必须**明确**且把 padding 算在高度内。
+   * 旧写法只有 `position:absolute;inset:0` + `padding-top:var(--m-safe-t)`：
+   * 两者由两套机制解算（inset 解算高度 vs content-box padding 外扩），真机 WebView 上
+   * 页面高度退化成"内容撑高"（IT14：竖列 52+547+56=655 CSS，视口只给 632），
+   * 于是底栏 719..775 被排到视口外、只剩 33 CSS 可见，按钮 168 phys 被裁成 72 phys。 */
+  height: 100%;
+  box-sizing: border-box;
+  /* 列容器自身不得变成"不可收缩的中间层"——否则子项（滚动区）的
+   * min-height:auto 会穿透到页面上，把末节点底栏推出视口（IT13 压扁缺陷）。 */
+  min-height: 0;
+  background: var(--m-bg);
+  padding-top: var(--m-safe-t);
+}
+#mob-root .m-topbar {
+  flex: 0 0 auto;
+  display: flex; align-items: center; gap: 10px;
+  height: 52px; padding: 0 var(--m-pad);
+  background: var(--m-panel);
+  border-bottom: 1px solid var(--m-line);
+}
+/* 品牌 LOGO：与桌面标题栏 tb-logo 同源（src/icons/logo.png，显示 18×18） */
+#mob-root .m-topbar-logo { width: 18px; height: 18px; display: block; flex: 0 0 auto; border-radius: 4px; }
+#mob-root .m-topbar-title { font-size: 17px; font-weight: 600; }
+#mob-root .m-topbar .m-iconbtn { margin-left: auto; }
+#mob-root .m-back {
+  width: 40px; height: 40px; border: 0; border-radius: var(--m-r-btn);
+  background: transparent; color: var(--m-txt); font-size: 20px;
+  display: flex; align-items: center; justify-content: center;
+}
+/* 滚动区：flex-basis 0 + min-height:0 —— 只有它可以让位，底栏一个字都不能缩。
+ * b1212f：原先只有 `flex: 1 1 auto`（缺 min-height:0），在真机 WebView 里滚动区的
+ * 自动最小尺寸被解析成内容高度，于是"该缩的不缩、不该缩的被缩"：IT13 dump 实测
+ * 滚动区 516..2193（559 CSS px，未缩到应有的更小值），底栏 2193..2256 只剩 21 CSS px。 */
+#mob-root .m-content { flex: 1 1 0; min-height: 0; overflow-y: auto; padding: 12px var(--m-pad) calc(var(--m-tab-h) + var(--m-safe-b) + 16px); }
+
+/* 底部 Tab（4 个：连接/会话/工具/我的，§3）*/
+#mob-root .m-tabbar {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  height: calc(var(--m-tab-h) + var(--m-safe-b));
+  padding-bottom: var(--m-safe-b);
+  display: flex;
+  background: var(--m-panel);
+  border-top: 1px solid var(--m-line);
+  z-index: 20;
+}
+#mob-root .m-tab {
+  flex: 1; border: 0; background: transparent; color: var(--m-sub);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 2px; font-size: 11px; font-weight: 500;
+  position: relative; min-height: 44px;
+}
+#mob-root .m-tab .m-tab-ico { font-size: 20px; line-height: 1; }
+#mob-root .m-tab.active { color: var(--m-acc); }
+/* 角标（活跃会话数，§5 M3）*/
+#mob-root .m-badge {
+  position: absolute; top: 6px; right: calc(50% - 22px);
+  min-width: 16px; height: 16px; padding: 0 4px;
+  border-radius: 8px; background: var(--m-bad); color: #fff;
+  font-size: 11px; font-weight: 500; line-height: 16px; text-align: center;
+}
+#mob-root .m-badge.hidden { display: none; }
+
+/* =========================================================================
+ * 组件：卡片 / chips / 表单 / 按钮
+ * ========================================================================= */
+#mob-root .m-card {
+  position: relative;
+  background: var(--m-panel);
+  border: 1px solid var(--m-line);
+  border-radius: var(--m-r-card);
+  padding: 12px 16px 12px 20px;
+  margin-bottom: 10px;
+  display: flex; align-items: center; gap: 12px;
+  min-height: 64px;
+}
+#mob-root .m-card:active { background: var(--m-panel2); }
+/* 分组色条（§5 M1 卡片）*/
+#mob-root .m-card-bar {
+  position: absolute; left: 8px; top: 12px; bottom: 12px;
+  width: 4px; border-radius: 2px; background: var(--m-sub);
+}
+#mob-root .m-card-main { flex: 1 1 auto; min-width: 0; }
+#mob-root .m-card-title { font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 6px; }
+#mob-root .m-card-sub { font-size: 13px; color: var(--m-sub); }
+/* 状态点：绿=快照在线过（§5 M1）*/
+#mob-root .m-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--m-sub); flex: 0 0 auto; }
+#mob-root .m-dot.ok { background: var(--m-ok); }
+
+#mob-root .m-iconbtn {
+  width: 40px; height: 40px; border: 0; border-radius: var(--m-r-btn);
+  background: transparent; color: var(--m-sub); font-size: 18px;
+  display: flex; align-items: center; justify-content: center; flex: 0 0 auto;
+}
+#mob-root .m-iconbtn:active { background: var(--m-panel2); }
+
+#mob-root .m-btn {
+  border: 1px solid var(--m-line); border-radius: var(--m-r-btn);
+  background: var(--m-panel2); color: var(--m-txt);
+  min-height: 44px; padding: 10px 16px;
+  font-size: 15px; font-weight: 500;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+}
+#mob-root .m-btn:active { filter: brightness(1.15); }
+#mob-root .m-btn.primary { background: var(--m-acc); border-color: var(--m-acc); color: #fff; }
+#mob-root .m-btn.danger { background: transparent; border-color: var(--m-bad); color: var(--m-bad); }
+#mob-root .m-btn.block { display: flex; width: 100%; }
+#mob-root .m-btn-row { display: flex; gap: 10px; }
+#mob-root .m-btn-row > .m-btn { flex: 1; }
+
+/* =========================================================================
+ * 表单页结构：页面级 flex 列 = 顶栏 + 滚动区 + 操作栏（b12130 结构方案 → b12131 底栏改 fixed）
+ *
+ * 【D4V-02 缘起】长表单（展开「高级/网关/敲门」）底部按钮被顶出视野 → 把「保存 / 保存并连接」
+ *   搬出滚动区，挂成 .m-page 的静态末节点（D4V-02-locate.png / FIX-REPORT-D4.md）。
+ *
+ * 【IT13（b1212f）→ IT14（b12130）两窗实测的定性变化】
+ *   IT13：底栏 21 CSS px、按钮 12 CSS px → 当时判为"被压扁"，于是 b1212f 补了
+ *         flex:0 0 auto + min-height:56px + box-sizing:border-box + 滚动区 min-height:0。
+ *   IT14：底栏 top=2157 phys = **719 CSS**、bounds 只到 2256（= WebView 底边）、按钮 72 phys、
+ *         「▸ 网关 未配置」溢出到 [48,2253][1104,2256]（3 phys）。
+ *         把 dump 当尺子算一遍：底栏 min-height:56px **是生效的**（竖列 52+547+56 = 655 CSS），
+ *         但可用高度只有 752−120 = **632 CSS** → 底栏排在 719..775，越过视口底 22 CSS，
+ *         WebView 只裁出 719..752 那 33 CSS；按钮真实布局 56 CSS = 168 phys 也被一起裁成 72。
+ *         **所以真实缺陷不是"底栏变矮"，而是"底栏被排到视口外"**；残留那一条又正好落在
+ *         系统手势热区 → tap 被吞（点不动）。再调底栏的 min-height/flex 数值不可能修好它。
+ *   （APK 5AFA1C72 内嵌的 mobile.css 与仓库源文件 sha256 完全一致 = b85e3d55…，可复算：
+ *     `node -e` 从 APK 的 lib/arm64-v8a/libeasyrdp_app_lib.so 里 brotli 解出
+ *     /ui/mobile/mobile.css，与 src/ui/mobile/mobile.css 比对 → identical。
+ *     即 b1212f 的三条不变量确实在真机上生效，仍出界。）
+ *
+ * 【病根（结构，三处叠加）】
+ *   ① `.m-page` 用 `position:absolute;inset:0` 解算高度、又用 `padding-top:var(--m-safe-t)`
+ *      （本机 env() = 120 CSS px），却没声明 box-sizing：高度与内边距由两套机制各自解算，
+ *      真机 WebView 上页面高度退化成"内容撑高"，flex 的可分配空间变成 655 而不是 632。
+ *   ② `.form-actions` 依赖 `position: sticky; bottom: 0`：它本身已是文档流末节点，最近的
+ *      scrollport 又是 `#mob-root{overflow:hidden}` —— sticky 既无滚动偏移可用，又让"底栏
+ *      到底按谁定位"随 WebView 实现漂移（同一份 CSS 在 IT13/IT14 分别给出 21/33 CSS 可见高度）。
+ *      **结构方案不再依赖 sticky**：底栏是 flex 列里的普通末节点，靠"列定高 + 自己不可缩"。
+ *   ③ 滚动区没有专属结构类（`.m-content` 同时是"通用内容容器"，其 padding-bottom 由
+ *      --m-tab-h 计算再被 .m-page.m-form 覆盖，4 个类名互抢特异性）→ 可分配高度不可预测。
+ *
+ * 【修法（结构，缺一条就会复发）】
+ *   A. `.m-page` **定高 + border-box**：`height:100%; box-sizing:border-box;` →
+ *      页面 border box 永远 = 视口高，padding-top 算在高度内，永远不会"内容撑高越界"。
+ *   B. 滚动区升级为**专属结构类 `.m-scroll`**：`flex:1 1 auto; min-height:0; overflow-y:auto;`
+ *      —— 列里唯一可伸缩项；折叠区（网关/敲门/高级）的 head/body 全在它内部，只能在它里面
+ *      滚动，不会溢出到底栏之上。
+ *   C. 底栏 = `.m-page` 的**最后一个兄弟**（不是 .m-scroll 的后代），**但 b12131 起不再靠
+ *      列内落位**：`position:fixed; left:0; right:0; bottom:0; z-index:60;` +
+ *      `min-height:56px; box-sizing:border-box;`。理由（两窗 dump 逐字节相同 = flex 收缩在设备端
+ *      没发生）见下面 "C. 操作栏（b12131）" 的注释。fixed 后底栏几何与父级高度无关，只由视口决定：
+ *      底栏下沿 = 视口底，盒高 = 1(border) + 8 + 56 + (safe-b + 8)；滚动区靠 padding-bottom 让位。
+ *   另：按钮自身 height/min-height 都是 56px（主按钮可见高度 ≥56 CSS = 168 phys @dpr3，
+ *      满足 ≥132 phys 判据）。
+ *
+ * 【安全区只算一次】底栏 padding-bottom = var(--m-safe-b) + 8px；表单页滚动区
+ *   padding-bottom = 56 + 16 + var(--m-safe-b)（见下方 .m-page.m-form .m-scroll / .m-content），
+ *   只为"别被固定底栏遮住"让位，不与安全区语义重复计算。
+ * 【键盘】不新增全局监听：Android adjustResize 时布局视口收缩，fixed 底栏随视口上移；
+ *   键盘弹出时 env(safe-area-inset-bottom)=0，不叠多余空隙。
+ * 【影响面】.m-scroll 只挂在表单页（app.js renderForm）；其余页仍用 .m-content，零影响。
+ * 【门禁】scripts\lint-mobile-ui.mjs R1/R4/R5/R6/R7/R8 + verification\mobile-ui-20261212\
+ *   form-actions-test.mjs（含 renderForm() 真实 DOM 结构断言 + fixed 祖先链扫描）。
+ * ========================================================================= */
+
+/* B. 专属滚动区（表单页）：列里**唯一**可伸缩项。
+ * basis auto + shrink 1 + min-height:0 → 只在空间不够时让位，且能缩到 0；
+ * grow 1 → 内容不满一屏时铺满剩余（底栏始终贴页底）。
+ * overflow-y:auto 同时也是"溢出闸门"：折叠区展开到多长都只能在它内部滚动，
+ * 绝不会像 IT14 那样以兄弟行身份压到底栏上（dump 里那 3 phys 的「▸ 网关 未配置」）。 */
+#mob-root .m-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  /* 自成 BFC/滚动容器：内部浮动或外边距不外溢、不参与底栏定位 */
+  position: relative;
+}
+
+/* C. 操作栏（b12131）：**position: fixed** —— 彻底与父容器高度/收缩/裁切解耦。
+ *
+ * 【为什么不再靠 flex 列落位】IT14（b1212f）与 IT15（b12130）两窗的 dump **逐字节相同**
+ * （008-scroll-1.xml 与 010-scroll-1.xml 的 sha256 均为 3862F5C7…），底栏 top 恒为
+ * 2157 phys = 719 CSS、按钮被视口底边裁成 72 phys；而 b12130 的前端确实进了运行时
+ * （libeasyrdp_app_lib.so 08:29、app-universal-release.apk 08:36，均晚于源码 07:30/07:36）。
+ * 同一份 CSS + 同一套 DOM 在本地 Chromium（layout-harness，1152×2256@dpr3 等价视口）算出的
+ * 底栏是**完整落在视口内**的 → CSS 数值与结构都不缺，缺的是设备端"滚动区按 flex 收缩"这步
+ * （纵向需求 52+547+73=672 > 可用 632，差 40 CSS 没有收缩）。根因未定，故改用 fixed 规避。
+ *
+ * 【fixed 的语义】包含块是**视口**，与 .m-page/.m-page-host 的高度解算、页面列 flex 分配、
+ * 以及 #mob-root{overflow:hidden} 的裁切全部无关：只要祖先链上没有
+ * transform/filter/perspective/contain/will-change（见下方「fixed 祖先链守卫」），
+ * 底栏下沿恒 = 视口底，盒高 = border 1 + padding 8 + 按钮 56 + padding-bottom(safe-b+8)。
+ * 真机判据：主按钮 bounds 高度 ≥132 phys（44dp×3）且 bottom < 2256（不贴底、不落手势热区）。 */
+#mob-root .form-actions {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  flex: 0 0 auto;
+  min-height: 56px;
+  box-sizing: border-box;
+  align-items: stretch;
+  display: flex;
+  gap: 10px;
+  padding: 8px var(--m-pad) calc(var(--m-safe-b) + 8px);
+  background: var(--m-panel);
+  border-top: 1px solid var(--m-line);
+  box-shadow: 0 -6px 14px rgba(0, 0, 0, .22);
+}
+/* 窄屏双按钮等宽可压缩（文案长的语种不换行挤爆底栏）；高度**写死 56px** 且 border-box：
+ * `.m-btn` 本体只有 min-height:44px + padding:10px 16px，若底栏被任何规则压成 auto
+ * （历史现象：dump 里按钮只剩 24 CSS px），按钮会跟着缩；这里用 height 而非 min-height 兜死。
+ * 真机判据：dump 里按钮 bounds 高度 ≥132 phys（44dp×3，IT15 实为 72 phys = 被裁）。 */
+#mob-root .form-actions > .m-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 56px;
+  min-height: 56px;
+  line-height: 56px;
+  box-sizing: border-box;
+}
+/* B'. 滚动区必须给底栏**让位**（b12131）：fixed 底栏脱离文档流后不再占位，
+ * 因此滚动区要自己留出「底栏高 56 + 余量 16 + 安全区」，否则最后一行/折叠区会被底栏压住。
+ * 覆盖 4 类组合：文件底部 D3a 的 `#mob-root .m-page.m-no-tab .m-content`（1 id + 3 类）与
+ * `.m-page.m-form .m-content` 同权且写在后面 —— 表单页必须写足 4 类（.m-page.m-form.m-no-tab）
+ * 才盖得住，不能只靠书写顺序。（IT14 前这里给的是 8px，那一版底栏在文档流内、不需要让位。） */
+#mob-root .m-page.m-form .m-content,
+#mob-root .m-page.m-form .m-scroll,
+#mob-root .m-page.m-form.m-no-tab .m-content,
+#mob-root .m-page.m-form.m-no-tab .m-scroll { padding-bottom: calc(56px + 16px + var(--m-safe-b)); }
+
+/* fixed 祖先链守卫（b12131）：`.form-actions` 改成 position:fixed 后，它相对**视口**定位，
+ * 前提是祖先链上没有 transform / filter / perspective / contain / will-change —— 任一存在都会
+ * 把包含块换成该祖先，底栏立刻回到"被父容器高度/裁切支配"的老路上（这类失效是静默的：
+ * 面板照样画出来，只是位置错了）。这里把三个祖先显式钉成初始值，挡住后来者随手加动画/滤镜。
+ * 禁用类清单（离线断言维护同一份）：m-transform-* / m-filter-* / m-contain-* / m-willchange-* / m-anim-*。 */
+#mob-root,
+#mob-root .m-page-host,
+#mob-root .m-page {
+  transform: none;
+  filter: none;
+  perspective: none;
+  contain: none;
+  will-change: auto;
+}
+
+/* D. 顶部兜底主操作条（b12132，**UX 安全网**）------------------------------------------
+ * 【为什么存在】IT13/IT14/IT15 三版底栏几何（调数值 → 定高舞台 → position:fixed）在真机上
+ *   全未生效：`保存并连接` bounds 恒为 [591,2184][1104,2256]（72 phys = 24 CSS、下沿 = WebView
+ *   底边），且 b1212f/b12130 两版 dump 逐字节相同；按钮**宽度正常**（各约 171 CSS 铺满 384 CSS）
+ *   → 布局列宽正确、只有高度异常。点中心后 dump 唯一变化是密码框 `…3edc` → `…3edc.`，
+ *   说明命中落到了密码框而非按钮 ⇒ 怀疑「dump bounds 与真实命中区不一致」或节点被裁成可见条。
+ * 【本条的作用】在根因未定前给一条**文档流内**（不用 fixed/sticky）的主操作，让流程能通：
+ *   页面 height:100% 时它必然落在首屏，命中区不可能被底边裁切。
+ * 【并存关系】与底部 `.form-actions` **并存**，底部栏继续修；本条不得在底栏真机取证通过前删除。
+ * 高度 48px + border-box + 左右 var(--m-pad) 外边距，两按钮时间距 8px、可换行（窄屏/长文案）。 */
+#mob-root .m-form-topact {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex: 0 0 auto;
+  height: 48px;
+  box-sizing: border-box;
+  margin: 8px var(--m-pad);
+}
+#mob-root .m-form-topact > .m-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 48px;
+  min-height: 48px;
+  line-height: 48px;
+  box-sizing: border-box;
+}
+
+/* E. 诊断文本面板（b12132）：#mobdiag 时把探针渲染成 **dump 可读的多行纯文本**。
+ * 该设备 `adb exec-out screencap` 恒 0 字节 → 只能靠 `uiautomator dump` 取证，所以诊断信息
+ * 必须是真实文本节点（不可画在 canvas / 浮层里，那种在 dump 里看不见）。
+ * 贴页面顶部（top:0）、pointer-events:none（点击穿透、不遮挡底栏命中测试）、z-index 最高。 */
+#mob-root .m-probe {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 9999;
+  background: #000c;
+  color: #0f0;
+  font: 11px/1.35 monospace;
+  padding: 6px;
+  pointer-events: none;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+#mob-root .m-probe .m-probe-line { font: inherit; line-height: 1.35; margin: 0; }
+
+/* chips（收藏横滑 / 快捷项，§5 M1）*/
+#mob-root .m-chip-row {
+  display: flex; gap: 8px; overflow-x: auto; padding: 8px var(--m-pad);
+  scrollbar-width: none; -webkit-overflow-scrolling: touch;
+}
+#mob-root .m-chip-row::-webkit-scrollbar { display: none; }
+#mob-root .m-chip {
+  flex: 0 0 auto; max-width: 180px;
+  border: 1px solid var(--m-line); border-radius: var(--m-r-chip);
+  background: var(--m-panel); color: var(--m-txt);
+  min-height: 36px; padding: 6px 14px; font-size: 13px;
+  display: inline-flex; align-items: center; gap: 6px;
+}
+#mob-root .m-chip .m-chip-star { color: var(--m-warn); }
+#mob-root .m-chip:active { background: var(--m-panel2); }
+#mob-root .m-chip.on { border-color: var(--m-acc); color: var(--m-acc); background: var(--m-acc-soft); }
+
+/* 表单（§5 M2）*/
+#mob-root .m-label { display: block; font-size: 13px; color: var(--m-sub); margin: 12px 2px 6px; }
+#mob-root .m-input {
+  width: 100%; min-height: 44px;
+  border: 1px solid var(--m-line); border-radius: var(--m-r-btn);
+  background: var(--m-panel2); color: var(--m-txt);
+  padding: 10px 12px; font-size: 15px; outline: none;
+}
+#mob-root .m-input:focus { border-color: var(--m-acc); }
+#mob-root .m-input::placeholder { color: var(--m-sub); }
+#mob-root .m-field-err { font-size: 12px; color: var(--m-bad); margin-top: 4px; }
+#mob-root .m-select { appearance: none; -webkit-appearance: none; }
+#mob-root .m-search-row { display: flex; align-items: center; gap: 8px; padding: 10px var(--m-pad) 2px; }
+#mob-root .m-search-row .m-input { flex: 1; }
+
+/* 分组头（可折叠，§5 M1）*/
+#mob-root .m-group-head {
+  display: flex; align-items: center; gap: 8px;
+  min-height: 44px; padding: 4px 2px;
+  color: var(--m-txt); font-size: 14px; font-weight: 600;
+  border: 0; background: transparent; width: 100%; text-align: left;
+}
+#mob-root .m-group-caret { color: var(--m-sub); font-size: 12px; width: 16px; }
+#mob-root .m-group-dot { width: 10px; height: 10px; border-radius: 3px; flex: 0 0 auto; }
+
+/* FAB（新建连接，§5 M1）*/
+#mob-root .m-fab {
+  position: absolute; right: 16px; bottom: calc(var(--m-tab-h) + var(--m-safe-b) + 16px);
+  width: 56px; height: 56px; border-radius: 28px; border: 0;
+  background: var(--m-acc); color: #fff; font-size: 28px; line-height: 1;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .35);
+  z-index: 15;
+}
+#mob-root .m-fab:active { filter: brightness(1.15); }
+
+/* 空态 */
+#mob-root .m-empty {
+  text-align: center; color: var(--m-sub); font-size: 14px;
+  padding: 48px 24px;
+}
+#mob-root .m-empty .m-empty-ico { font-size: 40px; margin-bottom: 12px; }
+
+/* =========================================================================
+ * 底部抽屉 Sheet（组合键/剪贴板/ActionSheet，§6.5/§6.6）
+ * ========================================================================= */
+#mob-root .m-sheet-mask {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, .5);
+  z-index: 40;
+}
+#mob-root .m-sheet {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  max-height: 72%;
+  background: var(--m-panel);
+  border-radius: 14px 14px 0 0;
+  border-top: 1px solid var(--m-line);
+  padding: 8px var(--m-pad) calc(12px + var(--m-safe-b));
+  z-index: 41;
+  display: flex; flex-direction: column;
+  animation: m-sheet-up .18s ease-out;
+}
+@keyframes m-sheet-up { from { transform: translateY(40%); opacity: .4; } to { transform: none; opacity: 1; } }
+#mob-root .m-sheet-handle {
+  width: 36px; height: 4px; border-radius: 2px;
+  background: var(--m-line); margin: 4px auto 10px; flex: 0 0 auto;
+}
+#mob-root .m-sheet-title { font-size: 15px; font-weight: 600; margin-bottom: 10px; flex: 0 0 auto; }
+#mob-root .m-sheet-body { overflow-y: auto; flex: 1 1 auto; min-height: 0; }
+#mob-root .m-sheet-item {
+  display: flex; align-items: center; gap: 10px;
+  width: 100%; min-height: 48px; padding: 10px 4px;
+  border: 0; border-bottom: 1px solid var(--m-line);
+  background: transparent; color: var(--m-txt); font-size: 15px; text-align: left;
+}
+#mob-root .m-sheet-item:last-child { border-bottom: 0; }
+#mob-root .m-sheet-item:active { background: var(--m-panel2); }
+#mob-root .m-sheet-item.danger { color: var(--m-bad); }
+#mob-root .m-sheet-item .m-sheet-ico { width: 22px; text-align: center; flex: 0 0 auto; }
+#mob-root .m-sheet-item .m-sheet-sub { font-size: 12px; color: var(--m-sub); }
+
+/* 组合键网格（§6.5）*/
+#mob-root .m-combo-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+  margin-bottom: 10px;
+}
+#mob-root .m-combo-btn {
+  min-height: 44px; border: 1px solid var(--m-line); border-radius: var(--m-r-btn);
+  background: var(--m-panel2); color: var(--m-txt); font-size: 13px; padding: 8px 6px;
+}
+#mob-root .m-combo-btn:active { border-color: var(--m-acc); color: var(--m-acc); }
+#mob-root .m-sas-btn {
+  width: 100%; min-height: 52px; border: 0; border-radius: var(--m-r-btn);
+  background: var(--m-bad); color: #fff; font-size: 16px; font-weight: 600;
+  margin-bottom: 12px;
+}
+#mob-root .m-sas-btn:active { filter: brightness(1.15); }
+#mob-root .m-section-hint { font-size: 12px; color: var(--m-sub); margin: 8px 0 6px; }
+
+/* 键盘捕获行（自定义组合键录入，§6.5）*/
+#mob-root .m-capture-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+#mob-root .m-capture-chip {
+  min-height: 36px; padding: 6px 12px; border-radius: var(--m-r-chip);
+  border: 1px dashed var(--m-acc); color: var(--m-acc); background: var(--m-acc-soft); font-size: 13px;
+}
+
+/* =========================================================================
+ * 会话画布页（M4 全屏沉浸，§6.1）
+ * ========================================================================= */
+#mob-root .m-canvas-page {
+  position: absolute; inset: 0;
+  background: var(--m-rdp-stage); /* 恒黑，不随主题翻转 */
+  z-index: 30;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  touch-action: none; /* 手势全接管，禁浏览器默认缩放/滚动 */
+}
+#mob-root .m-canvas-stage {
+  position: relative; flex: 1 1 auto; overflow: hidden;
+  background: var(--m-rdp-stage);
+  /* 崩溃级修复：touch-action 不继承（.m-canvas-page 上的 none 管不到本元素），
+     Android WebView 会把 stage 上的 pointer 序列转成滚动/长按手势并发
+     pointercancel——pointerup 永不到达，表现为"点击无痕迹"。 */
+  touch-action: none;
+}
+#mob-root .m-canvas {
+  position: absolute; left: 0; top: 0;
+  transform-origin: 0 0;
+  background: var(--m-rdp-stage);
+  image-rendering: auto;
+}
+
+/* 顶部薄条（3s 自动隐藏，§6.1）*/
+#mob-root .m-thinbar {
+  position: absolute; left: 0; right: 0; top: 0;
+  height: var(--m-thinbar-h);
+  padding-top: var(--m-safe-t);
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(15, 17, 23, .78); color: #e6e9f0;
+  backdrop-filter: blur(8px);
+  z-index: 36;
+  transition: opacity .2s;
+  font-size: 13px;
+}
+#mob-root .m-thinbar.hidden { opacity: 0; pointer-events: none; }
+#mob-root .m-thinbar-btn {
+  height: 32px; min-width: 32px; padding: 0 8px;
+  border: 0; border-radius: 8px; background: transparent; color: #e6e9f0; font-size: 16px;
+  display: flex; align-items: center; justify-content: center;
+}
+#mob-root .m-thinbar-name { color: #e6e9f0; font-weight: 500; }
+#mob-root .m-thinbar-fps {
+  font-size: 11px; font-weight: 500; color: #9fd0ff;
+  border: 1px solid rgba(255, 255, 255, .18); border-radius: var(--m-r-chip);
+  padding: 1px 8px;
+}
+
+/* dock 七键（3s 自动隐藏，§6.1）*/
+#mob-root .m-dock {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  height: calc(var(--m-dock-h) + var(--m-safe-b));
+  padding-bottom: var(--m-safe-b);
+  display: flex;
+  background: rgba(15, 17, 23, .82);
+  backdrop-filter: blur(8px);
+  z-index: 36;
+  transition: opacity .2s;
+}
+#mob-root .m-dock.hidden { opacity: 0; pointer-events: none; }
+#mob-root .m-dock-btn {
+  flex: 1; border: 0; background: transparent; color: #e6e9f0;
+  font-size: 20px; min-height: 44px;
+  display: flex; align-items: center; justify-content: center;
+}
+#mob-root .m-dock-btn.on, #mob-root .m-dock-btn:active { color: #9fd0ff; }
+
+/* 软键盘增强条（§6.4）*/
+#mob-root .m-kbbar {
+  /* 抬到 dock 之上：dock 与 kbbar 若同为 bottom:0，kbbar（z-index 37 > 36）会盖住
+     七键——⌨ 自身被遮挡后键盘条无法再收起（只能退出画布）。 */
+  position: absolute; left: 0; right: 0; bottom: calc(var(--m-dock-h) + var(--m-safe-b));
+  padding: 6px 8px calc(6px + var(--m-safe-b));
+  background: rgba(15, 17, 23, .92);
+  border-top: 1px solid var(--m-line);
+  z-index: 37;
+  display: flex; flex-direction: column; gap: 6px;
+}
+#mob-root .m-kbrow { display: flex; gap: 5px; overflow-x: auto; scrollbar-width: none; }
+#mob-root .m-kbrow::-webkit-scrollbar { display: none; }
+#mob-root .m-kbkey {
+  flex: 0 0 auto; min-width: 44px; height: 40px; padding: 0 10px;
+  border: 1px solid var(--m-line); border-radius: 8px;
+  background: #1e2230; color: #e6e9f0; font-size: 13px;
+  display: flex; align-items: center; justify-content: center;
+}
+#mob-root .m-kbkey.on { background: var(--m-acc-soft); border-color: var(--m-acc); color: var(--m-acc); }
+#mob-root .m-kbkey.lock { background: var(--m-acc); border-color: var(--m-acc); color: #fff; }
+#mob-root .m-kbkey.grow { flex: 1 1 auto; min-width: 72px; }
+/* IME 隐藏输入框：不占版面，仅接收系统键盘文本 */
+#mob-root .m-ime-input {
+  position: absolute; left: -9999px; top: 0;
+  width: 10px; height: 10px; opacity: 0;
+}
+
+/* 断开二次确认 / 通用对话框 */
+#mob-root .m-dialog-mask {
+  position: absolute; inset: 0; background: rgba(0, 0, 0, .55);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 60; padding: 24px;
+}
+#mob-root .m-dialog {
+  width: 100%; max-width: 340px;
+  background: var(--m-panel); border: 1px solid var(--m-line);
+  border-radius: var(--m-r-card); padding: 20px 16px 14px;
+}
+#mob-root .m-dialog-title { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+#mob-root .m-dialog-body { font-size: 14px; color: var(--m-sub); margin-bottom: 16px; }
+#mob-root .m-dialog-btns { display: flex; gap: 10px; }
+
+/* Toast */
+#mob-root .m-toast {
+  position: absolute; left: 50%; bottom: calc(72px + var(--m-safe-b));
+  transform: translateX(-50%);
+  max-width: 82%;
+  background: rgba(23, 26, 35, .95); color: #e6e9f0;
+  border: 1px solid var(--m-line); border-radius: var(--m-r-chip);
+  padding: 8px 16px; font-size: 13px;
+  z-index: 70; pointer-events: none;
+  animation: m-toast-in .16s ease-out;
+}
+#mob-root .m-toast.bad { border-color: var(--m-bad); color: #ffb4b4; }
+#mob-root .m-toast.ok { border-color: var(--m-ok); }
+@keyframes m-toast-in { from { transform: translate(-50%, 8px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
+
+/* =========================================================================
+ * M10 连接进度页（§5 M10）
+ * ========================================================================= */
+#mob-root .m-steps { padding: 20px 6px; }
+#mob-root .m-step {
+  display: flex; align-items: center; gap: 12px;
+  min-height: 44px; font-size: 15px; color: var(--m-sub);
+}
+#mob-root .m-step-ico {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 2px solid var(--m-line);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px; flex: 0 0 auto;
+}
+#mob-root .m-step.done { color: var(--m-txt); }
+#mob-root .m-step.done .m-step-ico { border-color: var(--m-ok); color: var(--m-ok); }
+#mob-root .m-step.active { color: var(--m-txt); }
+#mob-root .m-step.active .m-step-ico {
+  border-color: var(--m-acc); color: var(--m-acc);
+  animation: m-breath 1.2s ease-in-out infinite;
+}
+@keyframes m-breath { 0%, 100% { box-shadow: 0 0 0 0 var(--m-acc-soft); } 50% { box-shadow: 0 0 0 8px var(--m-acc-soft); } }
+#mob-root .m-step.fail { color: var(--m-bad); }
+#mob-root .m-step.fail .m-step-ico { border-color: var(--m-bad); color: var(--m-bad); }
+#mob-root .m-step-sub { font-size: 12px; color: var(--m-sub); }
+#mob-root .m-step.fail .m-step-sub { color: var(--m-bad); }
+
+/* OTP / NLA 凭据层（M9）*/
+#mob-root .m-otp-code {
+  width: 100%; min-height: 52px; text-align: center;
+  font-size: 22px; letter-spacing: 8px;
+  border: 1px solid var(--m-line); border-radius: var(--m-r-btn);
+  background: var(--m-panel2); color: var(--m-txt);
+}
+
+/* 设置列表（M7）*/
+#mob-root .m-set-group { margin-bottom: 14px; }
+#mob-root .m-set-head { font-size: 12px; color: var(--m-sub); padding: 8px 4px 4px; text-transform: uppercase; }
+#mob-root .m-set-row {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 50px; padding: 8px 4px;
+  border-bottom: 1px solid var(--m-line);
+  background: transparent; border-left: 0; border-right: 0; border-top: 0;
+  width: 100%; color: var(--m-txt); font-size: 15px; text-align: left;
+}
+#mob-root .m-set-row .m-set-val { color: var(--m-sub); font-size: 13px; }
+#mob-root .m-set-row:active { background: var(--m-panel2); }
+/* 开关（纯 CSS switch）*/
+#mob-root .m-switch {
+  position: relative; width: 44px; height: 26px; border-radius: 13px;
+  background: var(--m-line); border: 0; flex: 0 0 auto;
+  transition: background .15s;
+}
+#mob-root .m-switch::after {
+  content: ""; position: absolute; left: 2px; top: 2px;
+  width: 22px; height: 22px; border-radius: 50%; background: #fff;
+  transition: left .15s;
+}
+#mob-root .m-switch.on { background: var(--m-acc); }
+#mob-root .m-switch.on::after { left: 20px; }
+/* 强调色可视化色块 */
+#mob-root .m-acc-dot {
+  width: 28px; height: 28px; border-radius: 50%; border: 2px solid transparent; flex: 0 0 auto;
+}
+#mob-root .m-acc-dot.on { border-color: var(--m-txt); }
+
+/* =========================================================================
+ * boot.js 移动判定下隐藏桌面根节点（仅 Android 移动判定后才加 body.mobile-mode）
+ * ========================================================================= */
+body.mobile-mode > .titlebar,
+body.mobile-mode > .layout { display: none !important; }
+body.mobile-mode { overflow: hidden; }
+
+/* 触控目标与间距微调（§4.4：相邻目标 ≥8dp 由组件 gap 保证） */
+#mob-root button { -webkit-tap-highlight-color: transparent; }
+#mob-root input, #mob-root textarea { user-select: text; }
+
+/* =========================================================================
+ * 会话画布新增层（§6.2 边缘右滑工具抽屉 / §6.3 触控板指针层 / §6.6 文件列表）
+ * 说明：本段仅为 canvas.js 相关新增样式，追加在文件末尾，未重排既有规则。
+ * ========================================================================= */
+
+/* dock 名称气泡（§4.6①：dock 图标为主 + 长按弹名称，免疫 en/ko 长度差异） */
+#mob-root .m-dock-tip {
+  position: absolute; transform: translate(-50%, -100%);
+  max-width: 60%; padding: 6px 12px;
+  background: rgba(23, 26, 35, .96); color: #e6e9f0;
+  border: 1px solid var(--m-line); border-radius: var(--m-r-chip);
+  font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  z-index: 38; pointer-events: none;
+  animation: m-tip-in .12s ease-out;
+}
+@keyframes m-tip-in {
+  from { transform: translate(-50%, -90%); opacity: 0; }
+  to { transform: translate(-50%, -100%); opacity: 1; }
+}
+
+/* 触控板指针指示点（§6.3 a：仅触控板模式显示，松手 1.5s 淡出） */
+#mob-root .m-tp-pointer {
+  position: absolute; left: 0; top: 0;
+  width: 20px; height: 20px; margin: -10px 0 0 -10px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, .9);
+  background: rgba(0, 0, 0, .35);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .5), 0 0 10px rgba(120, 190, 255, .55);
+  pointer-events: none; z-index: 35;
+  opacity: .95;
+  transition: opacity .2s linear;
+}
+/* 中心十字（便于精确指向远端小控件，§6.3 动机） */
+#mob-root .m-tp-pointer::after {
+  content: ""; position: absolute; left: 50%; top: 50%;
+  width: 8px; height: 8px; margin: -4px 0 0 -4px;
+  background:
+    linear-gradient(#fff, #fff) center / 100% 1px no-repeat,
+    linear-gradient(#fff, #fff) center / 1px 100% no-repeat;
+  opacity: .9;
+}
+#mob-root .m-tp-pointer.fade { opacity: 0; }
+
+/* 剪贴板文件列表（§6.6 接收远端文件的结果行） */
+#mob-root .m-clip-filelist { margin-top: 10px; border-top: 1px solid var(--m-line); }
+#mob-root .m-clip-file {
+  font-size: 13px; color: var(--m-sub); padding: 6px 2px;
+  border-bottom: 1px solid var(--m-line);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+/* =========================================================================
+ * 2026-12-11 手机端 P1/P2 接线新增样式（方案 §5 M1/M3/M6/M7/M9/M10）
+ * 仅追加 app 新增类，不改既有规则；全部消费 --m-* token → 深浅主题同一套。
+ * ========================================================================= */
+
+/* 勾选行（M6 导入预览 / 导出选择 / M9「存入此连接」） */
+#mob-root .m-check-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 12px; margin: 6px 0;
+  background: var(--m-panel); border: 1px solid var(--m-line);
+  border-radius: var(--m-r-btn);
+}
+#mob-root .m-check-row input[type="checkbox"] {
+  width: 18px; height: 18px; flex: 0 0 auto; accent-color: var(--m-acc);
+}
+
+/* 重复项标记（M6 预览「已存在」） */
+#mob-root .m-dup-tag {
+  flex: 0 0 auto; font-size: 11px; line-height: 1; padding: 4px 8px;
+  border-radius: var(--m-r-chip); color: var(--m-warn);
+  background: rgba(245, 158, 11, .14); border: 1px solid rgba(245, 158, 11, .35);
+}
+
+/* 会话快照缩略图（M3）：16:9 缩略框，取不到快照时灰块占位 */
+#mob-root .m-thumb {
+  flex: 0 0 auto; width: 72px; height: 41px; border-radius: 8px;
+  overflow: hidden; background: var(--m-panel2); border: 1px solid var(--m-line);
+  display: flex; align-items: center; justify-content: center;
+}
+#mob-root .m-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+#mob-root .m-thumb-empty span { font-size: 9px; color: var(--m-sub); text-align: center; padding: 0 4px; }
+
+/* 断线会话置灰（M3：已断开 · 原因 · 重连） */
+#mob-root .m-card.m-dead { opacity: .55; filter: grayscale(.5); }
+#mob-root .m-card.m-dead .m-card-title { color: var(--m-sub); }
+
+/* 日志层（M10「查看日志」/复制最近日志） */
+#mob-root pre.m-log {
+  max-height: 46vh; overflow: auto; margin: 8px 0 0; padding: 10px;
+  font: 11px/1.5 Consolas, Menlo, monospace; color: var(--m-sub);
+  background: var(--m-panel2); border: 1px solid var(--m-line);
+  border-radius: var(--m-r-btn); white-space: pre-wrap; word-break: break-all;
+}
+
+/* 生物识别锁定页（M7 启动闸门未通过的唯一界面） */
+#mob-root .m-lock {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 10px; padding: var(--m-pad); text-align: center;
+}
+#mob-root .m-lock-ico { font-size: 44px; line-height: 1; }
+#mob-root .m-lock-title { font-size: 17px; font-weight: 600; }
+#mob-root .m-lock .m-btn { min-width: 180px; margin-top: 8px; }
+
+/* =========================================================================
+ * R-20261211-003 真机（CH-A Mate40 Pro / 329dp）验收缺陷补丁
+ * ========================================================================= */
+/* D6：会话卡片「继续/断开」按钮被 flex 压缩成竖排（真机 A13 截图 续/接、断/开 两行） */
+#mob-root .m-card > .m-btn,
+#mob-root .m-card-actrow > .m-btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 10px 12px;
+}
+/* D7：卡片副行（主机:端口）在窄屏被截成 "192.168.200.26…" —— 允许两行完整展示 */
+#mob-root .m-card-sub { white-space: normal; overflow-wrap: anywhere; line-height: 1.35; }
+#mob-root .m-card-sub.ell { white-space: nowrap; }
+/* E-2（真机第 11 窗 03:25–03:36 残留 FAIL）：`IP:PORT` 是**不可分割单元** ——
+ *   要么整段一行，要么整段省略号；绝不允许在 IP 中间或冒号处断行。
+ *
+ * b12133（独立自复审 R3 返工）——「继续/断开」被挤到第二行的根因与修法：
+ *   ① 旧规则 `.m-card-sub.m-addr{flex:1 0 100%}` 只对 **flex 父项**生效，而 `.m-addr`
+ *      的父级是 `.m-card-main`（无 display:flex，是普通 block）⇒ 这条是**空操作**；
+ *      它写成"地址独占一整行"的意图从来没有真正实现过。
+ *   ② 同时 `.m-card.m-card-addr{flex-wrap:wrap}`（下方）让 `.m-card` 变成可换行行盒：
+ *      `.m-card-main` 的 flex 基数是 max-content（地址 `nowrap`）⇒ 主列先把第一行占满，
+ *      两个按钮（`flex:0 0 auto`）被整体推到第二行；真机 dump 实测
+ *      「继续」[828,678][1053,813] / 「断开」[111,885][282,1020]，中心 Δy=207 phys。
+ *   修法（结构 ①，见 app.js card()）：把**地址行与主操作按钮一起**装进
+ *      `.m-card-actrow` —— 它是 `.m-card`（flex 容器）的**直接子项**，所以
+ *      `flex:1 0 100%` 真正生效（独占一整行）；行内 `align-items:center` 让地址文本与
+ *      按钮共享同一水平线（Δy=0）；地址 `flex:1 1 auto; min-width:0` 收缩并出省略号，
+ *      按钮 `flex:0 0 auto` 永不被压。窄列时是**省略号**，不是换行。 */
+#mob-root .m-card.m-card-addr { flex-wrap: wrap; }
+/* 地址 + 主操作按钮的专属行（b12133）：.m-card 的直接子项，独占一整行 */
+#mob-root .m-card-actrow {
+  flex: 1 0 100%;              /* 真正的 flex 父项 = .m-card → 本行宽度 = 整卡宽 */
+  display: flex;
+  align-items: center;         /* 地址文本与按钮同一水平线（Δy=0） */
+  gap: 8px;
+  min-width: 0;
+  margin-top: 2px;
+}
+/* 地址卡的主列：flex-basis 归零，保证「缩略图 + 主列」永远在同一行（不参与 wrap 判定） */
+#mob-root .m-card.m-card-addr > .m-card-main { flex: 1 1 0%; min-width: 0; }
+#mob-root .m-card-sub.m-addr {
+  flex: 1 1 auto;              /* b12133：在 .m-card-actrow 这个**真 flex 容器**里收缩 */
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  line-height: 1.35;
+}
+/* E-3（真机第 11 窗 FAIL）：通知权限被拒 → 画布内一行内联提示（连接照常，不弹窗不拦路）。
+ * 定位在 dock 上方（.m-thinbar / .m-dock 都是 absolute 覆盖层，薄条 3s 自动隐藏），
+ * pointer-events:none 保证不吞画布触控（RDP 手势照常）。 */
+#mob-root .m-notif-hint {
+  position: absolute; left: 0; right: 0;
+  bottom: calc(var(--m-dock-h) + var(--m-safe-b));
+  padding: 6px 12px;
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: center;
+  color: #ffd9a0;
+  background: rgba(15, 17, 23, .78);
+  border-top: 1px solid rgba(255, 217, 160, .35);
+  pointer-events: none;
+  z-index: 35;
+}
+/* D3b：dock 七键在窄屏需可压缩（flex-basis 0 + min-width 0），并压制 emoji 撑宽 */
+#mob-root .m-dock-btn {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 19px;
+}
+/* D3a：子页隐藏 Tab 栏后，内容区底部不再为 Tab 预留高度（否则留一条空带） */
+#mob-root .m-page.m-no-tab .m-content { padding-bottom: calc(var(--m-safe-b) + 16px); }
+/* D3 双保险：子页（表单/进度/导入/模板/组合键/反馈）隐藏底部 Tab 栏
+ * （真机复验：仅靠 inline display 在某次渲染里未生效，故用根节点类 + !important 兜底） */
+#mob-root.m-subpage > .m-tabbar { display: none !important; }

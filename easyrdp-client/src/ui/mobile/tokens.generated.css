@@ -1,0 +1,71 @@
+/* =========================================================================
+ * AUTO-GENERATED —— 请勿手改。
+ * 生成器：scripts/gen-mobile-tokens.mjs  源：src/ui/design-tokens.json
+ * 方案：docs/方案-手机版UI设计.md §4 / §8.3（token 单源，双端零漂移）
+ * 加载：boot.js 在 mobile.css 之前注入（tokens.generated.css → mobile.css）
+ * ========================================================================= */
+
+/* ---- §4.1/4.3/4.5 默认皮肤（暗色）+ a1 强调色 + §4.4 尺寸 ---- */
+#mob-root {
+  --m-bg: #0f1117;
+  --m-panel: #171a23;
+  --m-panel2: #1e2230;
+  --m-line: #2a2f3e;
+  --m-txt: #e6e9f0;
+  --m-sub: #8b93a7;
+  --m-rdp-stage: #000000;
+  --m-acc: #3b82f6;
+  --m-acc-soft: rgba(59, 130, 246, .15);
+  --m-ok: #22c55e;
+  --m-bad: #ef4444;
+  --m-warn: #f59e0b;
+  --m-r-card: 14px;
+  --m-r-btn: 10px;
+  --m-r-chip: 999px;
+  --m-pad: 16px;
+  --m-card-pad-v: 12px;
+  --m-card-pad-h: 16px;
+  --m-touch: 44px;
+  --m-gap: 8px;
+  --m-tab-h: 56px;
+  --m-tab-icon: 24px;
+  --m-fs-title: 17px;
+  --m-fs-card: 15px;
+  --m-fs-body: 15px;
+  --m-fs-caption: 13px;
+  --m-fs-badge: 11px;
+}
+
+/* ---- 浅色皮肤（a1 深一档；§4.2）---- */
+html[data-theme="light"] #mob-root {
+  --m-bg: #f4f5f8;
+  --m-panel: #ffffff;
+  --m-panel2: #eef0f4;
+  --m-line: #d8dce4;
+  --m-txt: #1b2233;
+  --m-sub: #5b6472;
+  --m-acc: #2563eb;
+  --m-acc-soft: rgba(37, 99, 235, .12);
+}
+
+/* ---- 强调色板 a2/a3（暗色亮档）---- */
+html[data-theme-accent="a2"] #mob-root {
+  --m-acc: #10b981;
+  --m-acc-soft: rgba(16, 185, 129, .15);
+}
+
+html[data-theme-accent="a3"] #mob-root {
+  --m-acc: #8b5cf6;
+  --m-acc-soft: rgba(139, 92, 246, .15);
+}
+
+/* ---- 强调色板 × 浅色（深一档；复合选择器特异性更高，顺序无关）---- */
+html[data-theme="light"][data-theme-accent="a2"] #mob-root {
+  --m-acc: #059669;
+  --m-acc-soft: rgba(5, 150, 105, .12);
+}
+
+html[data-theme="light"][data-theme-accent="a3"] #mob-root {
+  --m-acc: #7c3aed;
+  --m-acc-soft: rgba(124, 58, 214, .12);
+}

@@ -1,0 +1,611 @@
+12-03 19:13:51.549 25821 25821 I A00000/easyrdp-conn: 11:13:51.549 prefs loaded: la.trae.show:3389 hmtest3 res=720p recent=4 sessions=0 passLen=12
+12-03 19:13:51.549 25821 25821 I A00000/easyrdp-conn: 11:13:51.549 params: autoConn=1 autoRe=(default ARC on) forcePort= forceLand= clickSmoke= pocRes=720p typeSmoke= cadSmoke= twoWheelSmoke= zoomSmoke=
+12-03 19:13:51.605 25821 25821 I A00000/easyrdp-conn: 11:13:51.605 orientation -> portrait
+12-03 19:13:52.349 25821 25821 I A00000/easyrdp-conn: 11:13:52.349 version: easyrdp-ohos 0.1.0 | native=ok(freerdp linked) | napi-ohos | ohos-musl
+12-03 19:13:52.350 25821 25821 I A00000/easyrdp-conn: 11:13:52.350 view: reset (new session) rt1 scale=1.0 off=(0,0)
+12-03 19:13:52.350 25821 25821 I A00000/easyrdp-conn: 11:13:52.350 rt1 created: la.trae.show:3389 hmtest 1280x720 (parallel=1/4)
+12-03 19:13:52.358 25821 25821 I A00000/easyrdp-conn: 11:13:52.358 rt1 rdpConnect(1280x720) -> id=1 fromArc=false arcAttempt=0 parallel=1
+12-03 19:14:00.198 25821 25821 I A00000/easyrdp-conn: 11:14:00.198 saved /data/storage/el2/base/haps/entry/files/s1_frame_1.jpg (31630 bytes)
+12-03 19:14:00.199 25821 25821 I A00000/easyrdp-conn: 11:14:00.199 rt1 STATS frames=1|fps=0.1|deltaSend=1|avgSendMs=12|up=8s|initSkip=4
+12-03 19:14:03.200 25821 25821 I A00000/easyrdp-conn: 11:14:03.200 rt1 STATS frames=1|fps=0.1|deltaSend=1|avgSendMs=12|up=11s|initSkip=4
+12-03 19:14:06.201 25821 25821 I A00000/easyrdp-conn: 11:14:06.200 rt1 STATS frames=1|fps=0.1|deltaSend=1|avgSendMs=12|up=14s|initSkip=4
+12-03 19:14:07.555 25821 25821 I A00000/easyrdp-conn: 11:14:07.555 CLIP #1 (rt1) len=89 head="【提示】远端剪贴板服务未就绪（远端 rdpclip 未响应），本会话复制粘贴不可用。可在远端任务管理器结束 rdpcli"
+12-03 19:14:07.576 25821 25821 I A00000/easyrdp-conn: 11:14:07.576 CLIP #1 -> pasteboard OK
+12-03 19:14:08.200 25821 25821 I A00000/easyrdp-conn: 11:14:08.200 rtStartSecond: hmtest2 (auto dual-session via pocUser2)
+12-03 19:14:08.201 25821 25821 I A00000/easyrdp-conn: 11:14:08.200 view: reset (new session) rt2 scale=1.0 off=(0,0)
+12-03 19:14:08.201 25821 25821 I A00000/easyrdp-conn: 11:14:08.201 rt2 created: la.trae.show:3389 hmtest2 1280x720 (parallel=2/4)
+12-03 19:14:08.203 25821 25821 I A00000/easyrdp-conn: 11:14:08.203 rt2 rdpConnect(1280x720) -> id=2 fromArc=false arcAttempt=0 parallel=2
+12-03 19:14:09.203 25821 25821 I A00000/easyrdp-conn: 11:14:09.203 rt1 STATS frames=1|fps=0.1|deltaSend=1|avgSendMs=12|up=17s|initSkip=4
+12-03 19:14:12.207 25821 25821 I A00000/easyrdp-conn: 11:14:12.207 rt1 STATS frames=1|fps=0.1|deltaSend=1|avgSendMs=12|up=20s|initSkip=4
+12-03 19:14:13.882 25821 25821 I A00000/easyrdp-conn: 11:14:13.882 saved /data/storage/el2/base/haps/entry/files/s2_frame_1.jpg (19816 bytes)
+12-03 19:14:13.883 25821 25821 I A00000/easyrdp-conn: 11:14:13.883 rt2 STATS frames=1|fps=0.2|deltaSend=1|avgSendMs=8|up=6s|initSkip=6
+12-03 19:14:14.463 25821 25821 I A00000/easyrdp-conn: 11:14:14.463 saved /data/storage/el2/base/haps/entry/files/s2_frame_2.jpg (22820 bytes)
+12-03 19:14:15.211 25821 25821 I A00000/easyrdp-conn: 11:14:15.210 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=23s|initSkip=4
+12-03 19:14:16.890 25821 25821 I A00000/easyrdp-conn: 11:14:16.890 rt2 STATS frames=4|fps=0.5|deltaSend=1|avgSendMs=8|up=9s|initSkip=6
+12-03 19:14:18.213 25821 25821 I A00000/easyrdp-conn: 11:14:18.213 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=26s|initSkip=4
+12-03 19:14:19.899 25821 25821 I A00000/easyrdp-conn: 11:14:19.899 rt2 STATS frames=4|fps=0.3|deltaSend=1|avgSendMs=8|up=12s|initSkip=6
+12-03 19:14:21.219 25821 25821 I A00000/easyrdp-conn: 11:14:21.219 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=29s|initSkip=4
+12-03 19:14:22.893 25821 25821 I A00000/easyrdp-conn: 11:14:22.893 rt2 STATS frames=4|fps=0.3|deltaSend=1|avgSendMs=8|up=15s|initSkip=6
+12-03 19:14:24.223 25821 25821 I A00000/easyrdp-conn: 11:14:24.223 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=32s|initSkip=4
+12-03 19:14:25.913 25821 25821 I A00000/easyrdp-conn: 11:14:25.913 rt2 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=8|up=18s|initSkip=6
+12-03 19:14:27.225 25821 25821 I A00000/easyrdp-conn: 11:14:27.225 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=35s|initSkip=4
+12-03 19:14:28.918 25821 25821 I A00000/easyrdp-conn: 11:14:28.918 rt2 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=8|up=21s|initSkip=6
+12-03 19:14:30.231 25821 25821 I A00000/easyrdp-conn: 11:14:30.230 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=38s|initSkip=4
+12-03 19:14:31.920 25821 25821 I A00000/easyrdp-conn: 11:14:31.920 rt2 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=8|up=24s|initSkip=6
+12-03 19:14:33.233 25821 25821 I A00000/easyrdp-conn: 11:14:33.233 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=41s|initSkip=4
+12-03 19:14:34.928 25821 25821 I A00000/easyrdp-conn: 11:14:34.928 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=27s|initSkip=6
+12-03 19:14:36.237 25821 25821 I A00000/easyrdp-conn: 11:14:36.237 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=44s|initSkip=4
+12-03 19:14:36.284 25821 25821 I A00000/easyrdp-conn: 11:14:36.283 recent pick: la.trae.show:3389
+12-03 19:14:36.284 25821 25821 I A00000/easyrdp-conn: 11:14:36.284 view: reset (new session) rt3 scale=1.0 off=(0,0)
+12-03 19:14:36.284 25821 25821 I A00000/easyrdp-conn: 11:14:36.284 rt3 created: la.trae.show:3389 hmtest3 1280x720 (parallel=3/4)
+12-03 19:14:36.287 25821 25821 I A00000/easyrdp-conn: 11:14:36.287 rt3 rdpConnect(1280x720) -> id=3 fromArc=false arcAttempt=0 parallel=3
+12-03 19:14:37.934 25821 25821 I A00000/easyrdp-conn: 11:14:37.934 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=30s|initSkip=6
+12-03 19:14:39.239 25821 25821 I A00000/easyrdp-conn: 11:14:39.239 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=47s|initSkip=4
+12-03 19:14:40.935 25821 25821 I A00000/easyrdp-conn: 11:14:40.935 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=33s|initSkip=6
+12-03 19:14:41.766 25821 25821 I A00000/easyrdp-conn: 11:14:41.766 saved /data/storage/el2/base/haps/entry/files/s3_frame_1.jpg (20290 bytes)
+12-03 19:14:41.767 25821 25821 I A00000/easyrdp-conn: 11:14:41.767 rt3 STATS frames=1|fps=0.2|deltaSend=1|avgSendMs=13|up=5s|initSkip=5
+12-03 19:14:41.775 25821 25821 I A00000/easyrdp-conn: 11:14:41.774 saved /data/storage/el2/base/haps/entry/files/s3_frame_2.jpg (20536 bytes)
+12-03 19:14:42.243 25821 25821 I A00000/easyrdp-conn: 11:14:42.243 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=50s|initSkip=4
+12-03 19:14:43.948 25821 25821 I A00000/easyrdp-conn: 11:14:43.948 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=36s|initSkip=6
+12-03 19:14:44.769 25821 25821 I A00000/easyrdp-conn: 11:14:44.769 rt3 STATS frames=6|fps=0.7|deltaSend=1|avgSendMs=13|up=8s|initSkip=5
+12-03 19:14:45.246 25821 25821 I A00000/easyrdp-conn: 11:14:45.246 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=53s|initSkip=4
+12-03 19:14:46.950 25821 25821 I A00000/easyrdp-conn: 11:14:46.950 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=39s|initSkip=6
+12-03 19:14:47.775 25821 25821 I A00000/easyrdp-conn: 11:14:47.774 rt3 STATS frames=6|fps=0.5|deltaSend=1|avgSendMs=13|up=11s|initSkip=5
+12-03 19:14:48.251 25821 25821 I A00000/easyrdp-conn: 11:14:48.251 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=56s|initSkip=4
+12-03 19:14:49.954 25821 25821 I A00000/easyrdp-conn: 11:14:49.954 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=42s|initSkip=6
+12-03 19:14:50.784 25821 25821 I A00000/easyrdp-conn: 11:14:50.784 rt3 STATS frames=6|fps=0.4|deltaSend=1|avgSendMs=13|up=14s|initSkip=5
+12-03 19:14:51.259 25821 25821 I A00000/easyrdp-conn: 11:14:51.258 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=59s|initSkip=4
+12-03 19:14:52.954 25821 25821 I A00000/easyrdp-conn: 11:14:52.954 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=45s|initSkip=6
+12-03 19:14:53.787 25821 25821 I A00000/easyrdp-conn: 11:14:53.787 rt3 STATS frames=6|fps=0.3|deltaSend=1|avgSendMs=13|up=17s|initSkip=5
+12-03 19:14:54.265 25821 25821 I A00000/easyrdp-conn: 11:14:54.264 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=62s|initSkip=4
+12-03 19:14:55.958 25821 25821 I A00000/easyrdp-conn: 11:14:55.958 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=48s|initSkip=6
+12-03 19:14:56.794 25821 25821 I A00000/easyrdp-conn: 11:14:56.794 rt3 STATS frames=6|fps=0.3|deltaSend=1|avgSendMs=13|up=21s|initSkip=5
+12-03 19:14:57.266 25821 25821 I A00000/easyrdp-conn: 11:14:57.266 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=65s|initSkip=4
+12-03 19:14:58.960 25821 25821 I A00000/easyrdp-conn: 11:14:58.959 rt2 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=8|up=51s|initSkip=6
+12-03 19:14:59.798 25821 25821 I A00000/easyrdp-conn: 11:14:59.797 rt3 STATS frames=6|fps=0.3|deltaSend=1|avgSendMs=13|up=24s|initSkip=5
+12-03 19:15:00.267 25821 25821 I A00000/easyrdp-conn: 11:15:00.267 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=68s|initSkip=4
+12-03 19:15:00.597 25821 25821 I A00000/easyrdp-conn: 11:15:00.596 saved /data/storage/el2/base/haps/entry/files/s2_frame_5.jpg (25585 bytes)
+12-03 19:15:00.828 25821 25821 I A00000/easyrdp-conn: 11:15:00.828 saved /data/storage/el2/base/haps/entry/files/s3_frame_7.jpg (25574 bytes)
+12-03 19:15:01.962 25821 25821 I A00000/easyrdp-conn: 11:15:01.962 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=54s|initSkip=6
+12-03 19:15:02.802 25821 25821 I A00000/easyrdp-conn: 11:15:02.802 rt3 STATS frames=7|fps=0.3|deltaSend=1|avgSendMs=13|up=27s|initSkip=5
+12-03 19:15:03.277 25821 25821 I A00000/easyrdp-conn: 11:15:03.276 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=71s|initSkip=4
+12-03 19:15:04.965 25821 25821 I A00000/easyrdp-conn: 11:15:04.964 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=57s|initSkip=6
+12-03 19:15:05.810 25821 25821 I A00000/easyrdp-conn: 11:15:05.810 rt3 STATS frames=7|fps=0.2|deltaSend=1|avgSendMs=13|up=30s|initSkip=5
+12-03 19:15:06.284 25821 25821 I A00000/easyrdp-conn: 11:15:06.283 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=74s|initSkip=4
+12-03 19:15:07.972 25821 25821 I A00000/easyrdp-conn: 11:15:07.972 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=60s|initSkip=6
+12-03 19:15:08.816 25821 25821 I A00000/easyrdp-conn: 11:15:08.816 rt3 STATS frames=7|fps=0.2|deltaSend=1|avgSendMs=13|up=33s|initSkip=5
+12-03 19:15:09.286 25821 25821 I A00000/easyrdp-conn: 11:15:09.286 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=77s|initSkip=4
+12-03 19:15:10.981 25821 25821 I A00000/easyrdp-conn: 11:15:10.980 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=63s|initSkip=6
+12-03 19:15:11.818 25821 25821 I A00000/easyrdp-conn: 11:15:11.818 rt3 STATS frames=7|fps=0.2|deltaSend=1|avgSendMs=13|up=36s|initSkip=5
+12-03 19:15:12.290 25821 25821 I A00000/easyrdp-conn: 11:15:12.290 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=80s|initSkip=4
+12-03 19:15:13.982 25821 25821 I A00000/easyrdp-conn: 11:15:13.982 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=66s|initSkip=6
+12-03 19:15:14.858 25821 25821 I A00000/easyrdp-conn: 11:15:14.858 rt3 STATS frames=7|fps=0.2|deltaSend=1|avgSendMs=13|up=39s|initSkip=5
+12-03 19:15:14.925 25821 25821 I A00000/easyrdp-conn: 11:15:14.925 recent pick: la.trae.show:3389
+12-03 19:15:14.926 25821 25821 I A00000/easyrdp-conn: 11:15:14.926 view: reset (new session) rt4 scale=1.0 off=(0,0)
+12-03 19:15:14.926 25821 25821 I A00000/easyrdp-conn: 11:15:14.926 rt4 created: la.trae.show:3389 hmtest4 1280x720 (parallel=4/4)
+12-03 19:15:14.929 25821 25821 I A00000/easyrdp-conn: 11:15:14.928 rt4 rdpConnect(1280x720) -> id=4 fromArc=false arcAttempt=0 parallel=4
+12-03 19:15:15.298 25821 25821 I A00000/easyrdp-conn: 11:15:15.298 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=83s|initSkip=4
+12-03 19:15:16.987 25821 25821 I A00000/easyrdp-conn: 11:15:16.987 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=69s|initSkip=6
+12-03 19:15:17.837 25821 25821 I A00000/easyrdp-conn: 11:15:17.837 rt3 STATS frames=7|fps=0.2|deltaSend=1|avgSendMs=13|up=42s|initSkip=5
+12-03 19:15:18.301 25821 25821 I A00000/easyrdp-conn: 11:15:18.301 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=86s|initSkip=4
+12-03 19:15:19.992 25821 25821 I A00000/easyrdp-conn: 11:15:19.992 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=72s|initSkip=6
+12-03 19:15:20.194 25821 25821 I A00000/easyrdp-conn: 11:15:20.194 saved /data/storage/el2/base/haps/entry/files/s4_frame_1.jpg (19816 bytes)
+12-03 19:15:20.194 25821 25821 I A00000/easyrdp-conn: 11:15:20.194 rt4 STATS frames=1|fps=0.2|deltaSend=1|avgSendMs=13|up=5s|initSkip=5
+12-03 19:15:20.243 25821 25821 I A00000/easyrdp-conn: 11:15:20.243 saved /data/storage/el2/base/haps/entry/files/s4_frame_2.jpg (22820 bytes)
+12-03 19:15:20.847 25821 25821 I A00000/easyrdp-conn: 11:15:20.847 rt3 STATS frames=7|fps=0.2|deltaSend=1|avgSendMs=13|up=45s|initSkip=5
+12-03 19:15:21.302 25821 25821 I A00000/easyrdp-conn: 11:15:21.302 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=89s|initSkip=4
+12-03 19:15:22.992 25821 25821 I A00000/easyrdp-conn: 11:15:22.992 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=75s|initSkip=6
+12-03 19:15:23.191 25821 25821 I A00000/easyrdp-conn: 11:15:23.191 rt4 STATS frames=4|fps=0.5|deltaSend=1|avgSendMs=13|up=8s|initSkip=5
+12-03 19:15:23.857 25821 25821 I A00000/easyrdp-conn: 11:15:23.856 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=48s|initSkip=5
+12-03 19:15:24.302 25821 25821 I A00000/easyrdp-conn: 11:15:24.302 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=92s|initSkip=4
+12-03 19:15:25.998 25821 25821 I A00000/easyrdp-conn: 11:15:25.998 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=78s|initSkip=6
+12-03 19:15:26.192 25821 25821 I A00000/easyrdp-conn: 11:15:26.192 rt4 STATS frames=4|fps=0.4|deltaSend=1|avgSendMs=13|up=11s|initSkip=5
+12-03 19:15:26.865 25821 25821 I A00000/easyrdp-conn: 11:15:26.865 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=51s|initSkip=5
+12-03 19:15:27.307 25821 25821 I A00000/easyrdp-conn: 11:15:27.307 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=95s|initSkip=4
+12-03 19:15:29.001 25821 25821 I A00000/easyrdp-conn: 11:15:29.001 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=81s|initSkip=6
+12-03 19:15:29.195 25821 25821 I A00000/easyrdp-conn: 11:15:29.195 rt4 STATS frames=4|fps=0.3|deltaSend=1|avgSendMs=13|up=14s|initSkip=5
+12-03 19:15:29.871 25821 25821 I A00000/easyrdp-conn: 11:15:29.871 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=54s|initSkip=5
+12-03 19:15:30.319 25821 25821 I A00000/easyrdp-conn: 11:15:30.319 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=98s|initSkip=4
+12-03 19:15:32.006 25821 25821 I A00000/easyrdp-conn: 11:15:32.006 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=84s|initSkip=6
+12-03 19:15:32.197 25821 25821 I A00000/easyrdp-conn: 11:15:32.197 rt4 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=13|up=17s|initSkip=5
+12-03 19:15:32.874 25821 25821 I A00000/easyrdp-conn: 11:15:32.874 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=57s|initSkip=5
+12-03 19:15:33.326 25821 25821 I A00000/easyrdp-conn: 11:15:33.326 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=101s|initSkip=4
+12-03 19:15:35.007 25821 25821 I A00000/easyrdp-conn: 11:15:35.007 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=87s|initSkip=6
+12-03 19:15:35.200 25821 25821 I A00000/easyrdp-conn: 11:15:35.200 rt4 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=13|up=20s|initSkip=5
+12-03 19:15:35.878 25821 25821 I A00000/easyrdp-conn: 11:15:35.878 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=60s|initSkip=5
+12-03 19:15:36.334 25821 25821 I A00000/easyrdp-conn: 11:15:36.334 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=104s|initSkip=4
+12-03 19:15:38.009 25821 25821 I A00000/easyrdp-conn: 11:15:38.009 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=90s|initSkip=6
+12-03 19:15:38.200 25821 25821 I A00000/easyrdp-conn: 11:15:38.200 rt4 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=13|up=23s|initSkip=5
+12-03 19:15:38.886 25821 25821 I A00000/easyrdp-conn: 11:15:38.886 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=63s|initSkip=5
+12-03 19:15:39.341 25821 25821 I A00000/easyrdp-conn: 11:15:39.341 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=107s|initSkip=4
+12-03 19:15:41.019 25821 25821 I A00000/easyrdp-conn: 11:15:41.018 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=93s|initSkip=6
+12-03 19:15:41.203 25821 25821 I A00000/easyrdp-conn: 11:15:41.203 rt4 STATS frames=4|fps=0.2|deltaSend=1|avgSendMs=13|up=26s|initSkip=5
+12-03 19:15:41.892 25821 25821 I A00000/easyrdp-conn: 11:15:41.891 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=66s|initSkip=5
+12-03 19:15:42.343 25821 25821 I A00000/easyrdp-conn: 11:15:42.343 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=110s|initSkip=4
+12-03 19:15:44.019 25821 25821 I A00000/easyrdp-conn: 11:15:44.019 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=96s|initSkip=6
+12-03 19:15:44.208 25821 25821 I A00000/easyrdp-conn: 11:15:44.208 rt4 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=13|up=29s|initSkip=5
+12-03 19:15:44.900 25821 25821 I A00000/easyrdp-conn: 11:15:44.900 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=69s|initSkip=5
+12-03 19:15:45.349 25821 25821 I A00000/easyrdp-conn: 11:15:45.348 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=113s|initSkip=4
+12-03 19:15:47.022 25821 25821 I A00000/easyrdp-conn: 11:15:47.022 rt2 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=8|up=99s|initSkip=6
+12-03 19:15:47.218 25821 25821 I A00000/easyrdp-conn: 11:15:47.218 rt4 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=13|up=32s|initSkip=5
+12-03 19:15:47.902 25821 25821 I A00000/easyrdp-conn: 11:15:47.902 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=72s|initSkip=5
+12-03 19:15:48.357 25821 25821 I A00000/easyrdp-conn: 11:15:48.357 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=116s|initSkip=4
+12-03 19:15:50.023 25821 25821 I A00000/easyrdp-conn: 11:15:50.023 rt2 STATS frames=5|fps=0.0|deltaSend=1|avgSendMs=8|up=102s|initSkip=6
+12-03 19:15:50.222 25821 25821 I A00000/easyrdp-conn: 11:15:50.222 rt4 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=13|up=35s|initSkip=5
+12-03 19:15:50.905 25821 25821 I A00000/easyrdp-conn: 11:15:50.905 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=75s|initSkip=5
+12-03 19:15:51.358 25821 25821 I A00000/easyrdp-conn: 11:15:51.358 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=119s|initSkip=4
+12-03 19:15:53.027 25821 25821 I A00000/easyrdp-conn: 11:15:53.027 rt2 STATS frames=5|fps=0.0|deltaSend=1|avgSendMs=8|up=105s|initSkip=6
+12-03 19:15:53.223 25821 25821 I A00000/easyrdp-conn: 11:15:53.223 rt4 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=13|up=38s|initSkip=5
+12-03 19:15:53.911 25821 25821 I A00000/easyrdp-conn: 11:15:53.911 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=78s|initSkip=5
+12-03 19:15:54.365 25821 25821 I A00000/easyrdp-conn: 11:15:54.365 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=122s|initSkip=4
+12-03 19:15:56.028 25821 25821 I A00000/easyrdp-conn: 11:15:56.028 rt2 STATS frames=5|fps=0.0|deltaSend=1|avgSendMs=8|up=108s|initSkip=6
+12-03 19:15:56.232 25821 25821 I A00000/easyrdp-conn: 11:15:56.232 rt4 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=13|up=41s|initSkip=5
+12-03 19:15:56.919 25821 25821 I A00000/easyrdp-conn: 11:15:56.919 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=81s|initSkip=5
+12-03 19:15:57.371 25821 25821 I A00000/easyrdp-conn: 11:15:57.370 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=125s|initSkip=4
+12-03 19:15:59.030 25821 25821 I A00000/easyrdp-conn: 11:15:59.030 rt2 STATS frames=5|fps=0.0|deltaSend=1|avgSendMs=8|up=111s|initSkip=6
+12-03 19:15:59.236 25821 25821 I A00000/easyrdp-conn: 11:15:59.236 rt4 STATS frames=4|fps=0.1|deltaSend=1|avgSendMs=13|up=44s|initSkip=5
+12-03 19:15:59.922 25821 25821 I A00000/easyrdp-conn: 11:15:59.922 rt3 STATS frames=7|fps=0.1|deltaSend=1|avgSendMs=13|up=84s|initSkip=5
+12-03 19:16:00.383 25821 25821 I A00000/easyrdp-conn: 11:16:00.382 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=128s|initSkip=4
+12-03 19:16:00.618 25821 25821 I A00000/easyrdp-conn: 11:16:00.618 saved /data/storage/el2/base/haps/entry/files/s2_frame_6.jpg (25579 bytes)
+12-03 19:16:00.819 25821 25821 I A00000/easyrdp-conn: 11:16:00.819 saved /data/storage/el2/base/haps/entry/files/s3_frame_8.jpg (25578 bytes)
+12-03 19:16:00.939 25821 25821 I A00000/easyrdp-conn: 11:16:00.939 saved /data/storage/el2/base/haps/entry/files/s4_frame_5.jpg (25588 bytes)
+12-03 19:16:02.033 25821 25821 I A00000/easyrdp-conn: 11:16:02.033 rt2 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=8|up=114s|initSkip=6
+12-03 19:16:02.245 25821 25821 I A00000/easyrdp-conn: 11:16:02.245 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=47s|initSkip=5
+12-03 19:16:02.926 25821 25821 I A00000/easyrdp-conn: 11:16:02.926 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=87s|initSkip=5
+12-03 19:16:03.380 25821 25821 I A00000/easyrdp-conn: 11:16:03.380 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=131s|initSkip=4
+12-03 19:16:05.040 25821 25821 I A00000/easyrdp-conn: 11:16:05.039 rt2 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=8|up=117s|initSkip=6
+12-03 19:16:05.249 25821 25821 I A00000/easyrdp-conn: 11:16:05.248 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=50s|initSkip=5
+12-03 19:16:05.933 25821 25821 I A00000/easyrdp-conn: 11:16:05.933 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=90s|initSkip=5
+12-03 19:16:06.383 25821 25821 I A00000/easyrdp-conn: 11:16:06.383 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=134s|initSkip=4
+12-03 19:16:08.040 25821 25821 I A00000/easyrdp-conn: 11:16:08.040 rt2 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=8|up=120s|initSkip=6
+12-03 19:16:08.256 25821 25821 I A00000/easyrdp-conn: 11:16:08.256 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=53s|initSkip=5
+12-03 19:16:08.937 25821 25821 I A00000/easyrdp-conn: 11:16:08.936 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=93s|initSkip=5
+12-03 19:16:09.391 25821 25821 I A00000/easyrdp-conn: 11:16:09.390 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=137s|initSkip=4
+12-03 19:16:11.048 25821 25821 I A00000/easyrdp-conn: 11:16:11.048 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=123s|initSkip=6
+12-03 19:16:11.261 25821 25821 I A00000/easyrdp-conn: 11:16:11.261 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=56s|initSkip=5
+12-03 19:16:11.945 25821 25821 I A00000/easyrdp-conn: 11:16:11.945 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=96s|initSkip=5
+12-03 19:16:12.394 25821 25821 I A00000/easyrdp-conn: 11:16:12.393 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=140s|initSkip=4
+12-03 19:16:14.050 25821 25821 I A00000/easyrdp-conn: 11:16:14.050 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=126s|initSkip=6
+12-03 19:16:14.265 25821 25821 I A00000/easyrdp-conn: 11:16:14.265 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=59s|initSkip=5
+12-03 19:16:14.953 25821 25821 I A00000/easyrdp-conn: 11:16:14.953 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=99s|initSkip=5
+12-03 19:16:15.401 25821 25821 I A00000/easyrdp-conn: 11:16:15.401 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=143s|initSkip=4
+12-03 19:16:17.058 25821 25821 I A00000/easyrdp-conn: 11:16:17.058 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=129s|initSkip=6
+12-03 19:16:17.269 25821 25821 I A00000/easyrdp-conn: 11:16:17.269 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=62s|initSkip=5
+12-03 19:16:17.962 25821 25821 I A00000/easyrdp-conn: 11:16:17.962 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=102s|initSkip=5
+12-03 19:16:18.409 25821 25821 I A00000/easyrdp-conn: 11:16:18.409 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=146s|initSkip=4
+12-03 19:16:20.074 25821 25821 I A00000/easyrdp-conn: 11:16:20.073 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=132s|initSkip=6
+12-03 19:16:20.273 25821 25821 I A00000/easyrdp-conn: 11:16:20.273 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=65s|initSkip=5
+12-03 19:16:20.970 25821 25821 I A00000/easyrdp-conn: 11:16:20.970 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=105s|initSkip=5
+12-03 19:16:21.414 25821 25821 I A00000/easyrdp-conn: 11:16:21.414 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=149s|initSkip=4
+12-03 19:16:23.081 25821 25821 I A00000/easyrdp-conn: 11:16:23.079 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=135s|initSkip=6
+12-03 19:16:23.281 25821 25821 I A00000/easyrdp-conn: 11:16:23.281 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=68s|initSkip=5
+12-03 19:16:23.989 25821 25821 I A00000/easyrdp-conn: 11:16:23.989 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=108s|initSkip=5
+12-03 19:16:24.417 25821 25821 I A00000/easyrdp-conn: 11:16:24.417 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=152s|initSkip=4
+12-03 19:16:26.080 25821 25821 I A00000/easyrdp-conn: 11:16:26.080 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=138s|initSkip=6
+12-03 19:16:26.286 25821 25821 I A00000/easyrdp-conn: 11:16:26.286 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=71s|initSkip=5
+12-03 19:16:26.995 25821 25821 I A00000/easyrdp-conn: 11:16:26.995 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=111s|initSkip=5
+12-03 19:16:27.419 25821 25821 I A00000/easyrdp-conn: 11:16:27.419 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=155s|initSkip=4
+12-03 19:16:29.088 25821 25821 I A00000/easyrdp-conn: 11:16:29.088 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=141s|initSkip=6
+12-03 19:16:29.287 25821 25821 I A00000/easyrdp-conn: 11:16:29.287 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=74s|initSkip=5
+12-03 19:16:30.003 25821 25821 I A00000/easyrdp-conn: 11:16:30.003 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=114s|initSkip=5
+12-03 19:16:30.423 25821 25821 I A00000/easyrdp-conn: 11:16:30.423 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=158s|initSkip=4
+12-03 19:16:32.091 25821 25821 I A00000/easyrdp-conn: 11:16:32.091 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=144s|initSkip=6
+12-03 19:16:32.288 25821 25821 I A00000/easyrdp-conn: 11:16:32.288 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=77s|initSkip=5
+12-03 19:16:33.004 25821 25821 I A00000/easyrdp-conn: 11:16:33.004 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=117s|initSkip=5
+12-03 19:16:33.428 25821 25821 I A00000/easyrdp-conn: 11:16:33.428 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=161s|initSkip=4
+12-03 19:16:35.096 25821 25821 I A00000/easyrdp-conn: 11:16:35.096 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=147s|initSkip=6
+12-03 19:16:35.292 25821 25821 I A00000/easyrdp-conn: 11:16:35.292 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=80s|initSkip=5
+12-03 19:16:36.006 25821 25821 I A00000/easyrdp-conn: 11:16:36.005 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=120s|initSkip=5
+12-03 19:16:36.436 25821 25821 I A00000/easyrdp-conn: 11:16:36.435 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=164s|initSkip=4
+12-03 19:16:38.100 25821 25821 I A00000/easyrdp-conn: 11:16:38.099 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=150s|initSkip=6
+12-03 19:16:38.293 25821 25821 I A00000/easyrdp-conn: 11:16:38.292 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=83s|initSkip=5
+12-03 19:16:39.013 25821 25821 I A00000/easyrdp-conn: 11:16:39.013 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=123s|initSkip=5
+12-03 19:16:39.440 25821 25821 I A00000/easyrdp-conn: 11:16:39.440 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=167s|initSkip=4
+12-03 19:16:41.102 25821 25821 I A00000/easyrdp-conn: 11:16:41.102 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=153s|initSkip=6
+12-03 19:16:41.300 25821 25821 I A00000/easyrdp-conn: 11:16:41.299 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=86s|initSkip=5
+12-03 19:16:42.020 25821 25821 I A00000/easyrdp-conn: 11:16:42.020 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=126s|initSkip=5
+12-03 19:16:42.444 25821 25821 I A00000/easyrdp-conn: 11:16:42.444 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=170s|initSkip=4
+12-03 19:16:44.109 25821 25821 I A00000/easyrdp-conn: 11:16:44.109 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=156s|initSkip=6
+12-03 19:16:44.307 25821 25821 I A00000/easyrdp-conn: 11:16:44.307 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=89s|initSkip=5
+12-03 19:16:45.030 25821 25821 I A00000/easyrdp-conn: 11:16:45.030 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=129s|initSkip=5
+12-03 19:16:45.452 25821 25821 I A00000/easyrdp-conn: 11:16:45.452 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=173s|initSkip=4
+12-03 19:16:47.111 25821 25821 I A00000/easyrdp-conn: 11:16:47.110 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=159s|initSkip=6
+12-03 19:16:47.308 25821 25821 I A00000/easyrdp-conn: 11:16:47.308 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=92s|initSkip=5
+12-03 19:16:48.038 25821 25821 I A00000/easyrdp-conn: 11:16:48.038 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=132s|initSkip=5
+12-03 19:16:48.459 25821 25821 I A00000/easyrdp-conn: 11:16:48.459 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=176s|initSkip=4
+12-03 19:16:50.115 25821 25821 I A00000/easyrdp-conn: 11:16:50.115 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=162s|initSkip=6
+12-03 19:16:50.319 25821 25821 I A00000/easyrdp-conn: 11:16:50.319 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=95s|initSkip=5
+12-03 19:16:51.048 25821 25821 I A00000/easyrdp-conn: 11:16:51.048 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=135s|initSkip=5
+12-03 19:16:51.461 25821 25821 I A00000/easyrdp-conn: 11:16:51.461 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=179s|initSkip=4
+12-03 19:16:53.122 25821 25821 I A00000/easyrdp-conn: 11:16:53.122 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=165s|initSkip=6
+12-03 19:16:53.322 25821 25821 I A00000/easyrdp-conn: 11:16:53.321 rt4 STATS frames=5|fps=0.1|deltaSend=1|avgSendMs=13|up=98s|initSkip=5
+12-03 19:16:54.049 25821 25821 I A00000/easyrdp-conn: 11:16:54.049 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=138s|initSkip=5
+12-03 19:16:54.462 25821 25821 I A00000/easyrdp-conn: 11:16:54.462 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=182s|initSkip=4
+12-03 19:16:56.130 25821 25821 I A00000/easyrdp-conn: 11:16:56.130 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=168s|initSkip=6
+12-03 19:16:56.324 25821 25821 I A00000/easyrdp-conn: 11:16:56.324 rt4 STATS frames=5|fps=0.0|deltaSend=1|avgSendMs=13|up=101s|initSkip=5
+12-03 19:16:57.058 25821 25821 I A00000/easyrdp-conn: 11:16:57.058 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=141s|initSkip=5
+12-03 19:16:57.466 25821 25821 I A00000/easyrdp-conn: 11:16:57.466 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=185s|initSkip=4
+12-03 19:16:59.132 25821 25821 I A00000/easyrdp-conn: 11:16:59.131 rt2 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=8|up=171s|initSkip=6
+12-03 19:16:59.327 25821 25821 I A00000/easyrdp-conn: 11:16:59.327 rt4 STATS frames=5|fps=0.0|deltaSend=1|avgSendMs=13|up=104s|initSkip=5
+12-03 19:17:00.062 25821 25821 I A00000/easyrdp-conn: 11:17:00.062 rt3 STATS frames=8|fps=0.1|deltaSend=1|avgSendMs=13|up=144s|initSkip=5
+12-03 19:17:00.475 25821 25821 I A00000/easyrdp-conn: 11:17:00.474 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=188s|initSkip=4
+12-03 19:17:00.655 25821 25821 I A00000/easyrdp-conn: 11:17:00.655 saved /data/storage/el2/base/haps/entry/files/s2_frame_7.jpg (25576 bytes)
+12-03 19:17:00.819 25821 25821 I A00000/easyrdp-conn: 11:17:00.819 saved /data/storage/el2/base/haps/entry/files/s3_frame_9.jpg (25572 bytes)
+12-03 19:17:00.998 25821 25821 I A00000/easyrdp-conn: 11:17:00.998 saved /data/storage/el2/base/haps/entry/files/s4_frame_6.jpg (25563 bytes)
+12-03 19:17:02.136 25821 25821 I A00000/easyrdp-conn: 11:17:02.136 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=174s|initSkip=6
+12-03 19:17:02.330 25821 25821 I A00000/easyrdp-conn: 11:17:02.330 rt4 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=13|up=107s|initSkip=5
+12-03 19:17:03.070 25821 25821 I A00000/easyrdp-conn: 11:17:03.070 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=147s|initSkip=5
+12-03 19:17:03.478 25821 25821 I A00000/easyrdp-conn: 11:17:03.477 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=191s|initSkip=4
+12-03 19:17:05.136 25821 25821 I A00000/easyrdp-conn: 11:17:05.136 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=177s|initSkip=6
+12-03 19:17:05.334 25821 25821 I A00000/easyrdp-conn: 11:17:05.334 rt4 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=13|up=110s|initSkip=5
+12-03 19:17:06.072 25821 25821 I A00000/easyrdp-conn: 11:17:06.072 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=150s|initSkip=5
+12-03 19:17:06.482 25821 25821 I A00000/easyrdp-conn: 11:17:06.482 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=194s|initSkip=4
+12-03 19:17:08.145 25821 25821 I A00000/easyrdp-conn: 11:17:08.145 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=180s|initSkip=6
+12-03 19:17:08.341 25821 25821 I A00000/easyrdp-conn: 11:17:08.341 rt4 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=13|up=113s|initSkip=5
+12-03 19:17:09.072 25821 25821 I A00000/easyrdp-conn: 11:17:09.071 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=153s|initSkip=5
+12-03 19:17:09.486 25821 25821 I A00000/easyrdp-conn: 11:17:09.486 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=197s|initSkip=4
+12-03 19:17:11.152 25821 25821 I A00000/easyrdp-conn: 11:17:11.152 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=183s|initSkip=6
+12-03 19:17:11.347 25821 25821 I A00000/easyrdp-conn: 11:17:11.347 rt4 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=13|up=116s|initSkip=5
+12-03 19:17:12.075 25821 25821 I A00000/easyrdp-conn: 11:17:12.075 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=156s|initSkip=5
+12-03 19:17:12.486 25821 25821 I A00000/easyrdp-conn: 11:17:12.486 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=200s|initSkip=4
+12-03 19:17:14.160 25821 25821 I A00000/easyrdp-conn: 11:17:14.160 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=186s|initSkip=6
+12-03 19:17:14.353 25821 25821 I A00000/easyrdp-conn: 11:17:14.353 rt4 STATS frames=6|fps=0.1|deltaSend=1|avgSendMs=13|up=119s|initSkip=5
+12-03 19:17:15.081 25821 25821 I A00000/easyrdp-conn: 11:17:15.081 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=159s|initSkip=5
+12-03 19:17:15.488 25821 25821 I A00000/easyrdp-conn: 11:17:15.488 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=203s|initSkip=4
+12-03 19:17:17.167 25821 25821 I A00000/easyrdp-conn: 11:17:17.167 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=189s|initSkip=6
+12-03 19:17:17.357 25821 25821 I A00000/easyrdp-conn: 11:17:17.357 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=122s|initSkip=5
+12-03 19:17:18.090 25821 25821 I A00000/easyrdp-conn: 11:17:18.089 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=162s|initSkip=5
+12-03 19:17:18.497 25821 25821 I A00000/easyrdp-conn: 11:17:18.497 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=206s|initSkip=4
+12-03 19:17:20.168 25821 25821 I A00000/easyrdp-conn: 11:17:20.167 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=192s|initSkip=6
+12-03 19:17:20.363 25821 25821 I A00000/easyrdp-conn: 11:17:20.363 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=125s|initSkip=5
+12-03 19:17:21.097 25821 25821 I A00000/easyrdp-conn: 11:17:21.097 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=165s|initSkip=5
+12-03 19:17:21.504 25821 25821 I A00000/easyrdp-conn: 11:17:21.504 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=209s|initSkip=4
+12-03 19:17:23.171 25821 25821 I A00000/easyrdp-conn: 11:17:23.171 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=195s|initSkip=6
+12-03 19:17:23.371 25821 25821 I A00000/easyrdp-conn: 11:17:23.371 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=128s|initSkip=5
+12-03 19:17:24.100 25821 25821 I A00000/easyrdp-conn: 11:17:24.100 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=168s|initSkip=5
+12-03 19:17:24.508 25821 25821 I A00000/easyrdp-conn: 11:17:24.508 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=212s|initSkip=4
+12-03 19:17:26.182 25821 25821 I A00000/easyrdp-conn: 11:17:26.180 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=198s|initSkip=6
+12-03 19:17:26.381 25821 25821 I A00000/easyrdp-conn: 11:17:26.381 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=131s|initSkip=5
+12-03 19:17:27.103 25821 25821 I A00000/easyrdp-conn: 11:17:27.103 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=171s|initSkip=5
+12-03 19:17:27.512 25821 25821 I A00000/easyrdp-conn: 11:17:27.512 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=215s|initSkip=4
+12-03 19:17:29.188 25821 25821 I A00000/easyrdp-conn: 11:17:29.188 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=201s|initSkip=6
+12-03 19:17:29.383 25821 25821 I A00000/easyrdp-conn: 11:17:29.382 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=134s|initSkip=5
+12-03 19:17:30.109 25821 25821 I A00000/easyrdp-conn: 11:17:30.109 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=174s|initSkip=5
+12-03 19:17:30.518 25821 25821 I A00000/easyrdp-conn: 11:17:30.518 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=218s|initSkip=4
+12-03 19:17:32.197 25821 25821 I A00000/easyrdp-conn: 11:17:32.197 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=204s|initSkip=6
+12-03 19:17:32.390 25821 25821 I A00000/easyrdp-conn: 11:17:32.390 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=137s|initSkip=5
+12-03 19:17:33.117 25821 25821 I A00000/easyrdp-conn: 11:17:33.117 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=177s|initSkip=5
+12-03 19:17:33.525 25821 25821 I A00000/easyrdp-conn: 11:17:33.525 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=221s|initSkip=4
+12-03 19:17:35.198 25821 25821 I A00000/easyrdp-conn: 11:17:35.198 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=207s|initSkip=6
+12-03 19:17:35.391 25821 25821 I A00000/easyrdp-conn: 11:17:35.391 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=140s|initSkip=5
+12-03 19:17:36.125 25821 25821 I A00000/easyrdp-conn: 11:17:36.125 rt3 STATS frames=9|fps=0.1|deltaSend=1|avgSendMs=13|up=180s|initSkip=5
+12-03 19:17:36.532 25821 25821 I A00000/easyrdp-conn: 11:17:36.532 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=224s|initSkip=4
+12-03 19:17:38.208 25821 25821 I A00000/easyrdp-conn: 11:17:38.208 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=210s|initSkip=6
+12-03 19:17:38.396 25821 25821 I A00000/easyrdp-conn: 11:17:38.396 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=143s|initSkip=5
+12-03 19:17:39.126 25821 25821 I A00000/easyrdp-conn: 11:17:39.126 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=183s|initSkip=5
+12-03 19:17:39.537 25821 25821 I A00000/easyrdp-conn: 11:17:39.537 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=227s|initSkip=4
+12-03 19:17:41.210 25821 25821 I A00000/easyrdp-conn: 11:17:41.210 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=213s|initSkip=6
+12-03 19:17:41.400 25821 25821 I A00000/easyrdp-conn: 11:17:41.399 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=146s|initSkip=5
+12-03 19:17:42.130 25821 25821 I A00000/easyrdp-conn: 11:17:42.130 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=186s|initSkip=5
+12-03 19:17:42.541 25821 25821 I A00000/easyrdp-conn: 11:17:42.540 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=230s|initSkip=4
+12-03 19:17:44.217 25821 25821 I A00000/easyrdp-conn: 11:17:44.216 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=216s|initSkip=6
+12-03 19:17:44.404 25821 25821 I A00000/easyrdp-conn: 11:17:44.404 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=149s|initSkip=5
+12-03 19:17:45.134 25821 25821 I A00000/easyrdp-conn: 11:17:45.134 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=189s|initSkip=5
+12-03 19:17:45.541 25821 25821 I A00000/easyrdp-conn: 11:17:45.541 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=233s|initSkip=4
+12-03 19:17:47.218 25821 25821 I A00000/easyrdp-conn: 11:17:47.218 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=219s|initSkip=6
+12-03 19:17:47.411 25821 25821 I A00000/easyrdp-conn: 11:17:47.411 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=152s|initSkip=5
+12-03 19:17:48.141 25821 25821 I A00000/easyrdp-conn: 11:17:48.140 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=192s|initSkip=5
+12-03 19:17:48.549 25821 25821 I A00000/easyrdp-conn: 11:17:48.549 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=236s|initSkip=4
+12-03 19:17:50.222 25821 25821 I A00000/easyrdp-conn: 11:17:50.222 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=222s|initSkip=6
+12-03 19:17:50.413 25821 25821 I A00000/easyrdp-conn: 11:17:50.413 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=155s|initSkip=5
+12-03 19:17:51.146 25821 25821 I A00000/easyrdp-conn: 11:17:51.146 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=195s|initSkip=5
+12-03 19:17:51.555 25821 25821 I A00000/easyrdp-conn: 11:17:51.555 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=239s|initSkip=4
+12-03 19:17:53.229 25821 25821 I A00000/easyrdp-conn: 11:17:53.229 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=225s|initSkip=6
+12-03 19:17:53.422 25821 25821 I A00000/easyrdp-conn: 11:17:53.422 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=158s|initSkip=5
+12-03 19:17:54.156 25821 25821 I A00000/easyrdp-conn: 11:17:54.156 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=198s|initSkip=5
+12-03 19:17:54.558 25821 25821 I A00000/easyrdp-conn: 11:17:54.558 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=242s|initSkip=4
+12-03 19:17:56.235 25821 25821 I A00000/easyrdp-conn: 11:17:56.235 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=228s|initSkip=6
+12-03 19:17:56.424 25821 25821 I A00000/easyrdp-conn: 11:17:56.424 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=161s|initSkip=5
+12-03 19:17:57.158 25821 25821 I A00000/easyrdp-conn: 11:17:57.158 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=201s|initSkip=5
+12-03 19:17:57.563 25821 25821 I A00000/easyrdp-conn: 11:17:57.563 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=245s|initSkip=4
+12-03 19:17:59.238 25821 25821 I A00000/easyrdp-conn: 11:17:59.238 rt2 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=8|up=231s|initSkip=6
+12-03 19:17:59.431 25821 25821 I A00000/easyrdp-conn: 11:17:59.431 rt4 STATS frames=6|fps=0.0|deltaSend=1|avgSendMs=13|up=165s|initSkip=5
+12-03 19:18:00.164 25821 25821 I A00000/easyrdp-conn: 11:18:00.164 rt3 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=204s|initSkip=5
+12-03 19:18:00.568 25821 25821 I A00000/easyrdp-conn: 11:18:00.568 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=248s|initSkip=4
+12-03 19:18:00.786 25821 25821 I A00000/easyrdp-conn: 11:18:00.786 saved /data/storage/el2/base/haps/entry/files/s3_frame_10.jpg (25578 bytes)
+12-03 19:18:00.941 25821 25821 I A00000/easyrdp-conn: 11:18:00.941 saved /data/storage/el2/base/haps/entry/files/s4_frame_7.jpg (25596 bytes)
+12-03 19:18:01.234 25821 25821 I A00000/easyrdp-conn: 11:18:01.233 saved /data/storage/el2/base/haps/entry/files/s2_frame_8.jpg (25569 bytes)
+12-03 19:18:02.240 25821 25821 I A00000/easyrdp-conn: 11:18:02.240 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=234s|initSkip=6
+12-03 19:18:02.435 25821 25821 I A00000/easyrdp-conn: 11:18:02.435 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=168s|initSkip=5
+12-03 19:18:03.172 25821 25821 I A00000/easyrdp-conn: 11:18:03.172 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=207s|initSkip=5
+12-03 19:18:03.580 25821 25821 I A00000/easyrdp-conn: 11:18:03.576 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=251s|initSkip=4
+12-03 19:18:05.241 25821 25821 I A00000/easyrdp-conn: 11:18:05.241 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=237s|initSkip=6
+12-03 19:18:05.437 25821 25821 I A00000/easyrdp-conn: 11:18:05.437 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=171s|initSkip=5
+12-03 19:18:06.180 25821 25821 I A00000/easyrdp-conn: 11:18:06.179 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=210s|initSkip=5
+12-03 19:18:06.577 25821 25821 I A00000/easyrdp-conn: 11:18:06.576 rt1 STATS frames=1|fps=0.0|deltaSend=1|avgSendMs=12|up=254s|initSkip=4
+12-03 19:18:07.112 25821 25821 I A00000/easyrdp-conn: 11:18:07.112 session tab -> rt1 (会话1 la.trae.show:3389 active) parallel=4
+12-03 19:18:08.246 25821 25821 I A00000/easyrdp-conn: 11:18:08.246 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=240s|initSkip=6
+12-03 19:18:08.442 25821 25821 I A00000/easyrdp-conn: 11:18:08.441 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=174s|initSkip=5
+12-03 19:18:08.641 25821 25821 I A00000/easyrdp-conn: 11:18:08.641 rt1 rdpDisconnect(manual) called
+12-03 19:18:08.648 25821 25821 I A00000/easyrdp-conn: 11:18:08.647 rt1 CLOSED user disconnect
+12-03 19:18:08.648 25821 25821 I A00000/easyrdp-conn: 11:18:08.648 rt1 INTERVALS n/a
+12-03 19:18:09.184 25821 25821 I A00000/easyrdp-conn: 11:18:09.183 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=213s|initSkip=5
+12-03 19:18:11.249 25821 25821 I A00000/easyrdp-conn: 11:18:11.248 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=243s|initSkip=6
+12-03 19:18:11.448 25821 25821 I A00000/easyrdp-conn: 11:18:11.448 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=177s|initSkip=5
+12-03 19:18:12.186 25821 25821 I A00000/easyrdp-conn: 11:18:12.186 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=216s|initSkip=5
+12-03 19:18:14.254 25821 25821 I A00000/easyrdp-conn: 11:18:14.254 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=246s|initSkip=6
+12-03 19:18:14.455 25821 25821 I A00000/easyrdp-conn: 11:18:14.455 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=180s|initSkip=5
+12-03 19:18:15.189 25821 25821 I A00000/easyrdp-conn: 11:18:15.189 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=219s|initSkip=5
+12-03 19:18:17.260 25821 25821 I A00000/easyrdp-conn: 11:18:17.260 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=249s|initSkip=6
+12-03 19:18:17.463 25821 25821 I A00000/easyrdp-conn: 11:18:17.463 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=183s|initSkip=5
+12-03 19:18:18.193 25821 25821 I A00000/easyrdp-conn: 11:18:18.192 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=222s|initSkip=5
+12-03 19:18:20.262 25821 25821 I A00000/easyrdp-conn: 11:18:20.262 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=252s|initSkip=6
+12-03 19:18:20.466 25821 25821 I A00000/easyrdp-conn: 11:18:20.466 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=186s|initSkip=5
+12-03 19:18:21.193 25821 25821 I A00000/easyrdp-conn: 11:18:21.193 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=225s|initSkip=5
+12-03 19:18:23.263 25821 25821 I A00000/easyrdp-conn: 11:18:23.263 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=255s|initSkip=6
+12-03 19:18:23.473 25821 25821 I A00000/easyrdp-conn: 11:18:23.473 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=189s|initSkip=5
+12-03 19:18:24.206 25821 25821 I A00000/easyrdp-conn: 11:18:24.205 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=228s|initSkip=5
+12-03 19:18:25.271 25821 25821 I A00000/easyrdp-conn: 11:18:25.271 rt1 rdpConnect(1280x720) -> id=5 fromArc=false arcAttempt=0 parallel=4
+12-03 19:18:26.265 25821 25821 I A00000/easyrdp-conn: 11:18:26.265 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=258s|initSkip=6
+12-03 19:18:26.479 25821 25821 I A00000/easyrdp-conn: 11:18:26.479 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=192s|initSkip=5
+12-03 19:18:27.205 25821 25821 I A00000/easyrdp-conn: 11:18:27.205 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=231s|initSkip=5
+12-03 19:18:29.274 25821 25821 I A00000/easyrdp-conn: 11:18:29.274 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=261s|initSkip=6
+12-03 19:18:29.486 25821 25821 I A00000/easyrdp-conn: 11:18:29.486 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=195s|initSkip=5
+12-03 19:18:30.211 25821 25821 I A00000/easyrdp-conn: 11:18:30.211 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=234s|initSkip=5
+12-03 19:18:32.053 25821 25821 I A00000/easyrdp-conn: 11:18:32.053 saved /data/storage/el2/base/haps/entry/files/s1_frame_1.jpg (23324 bytes)
+12-03 19:18:32.053 25821 25821 I A00000/easyrdp-conn: 11:18:32.053 rt1 STATS frames=1|fps=0.1|deltaSend=1|avgSendMs=8|up=7s|initSkip=3
+12-03 19:18:32.062 25821 25821 I A00000/easyrdp-conn: 11:18:32.062 saved /data/storage/el2/base/haps/entry/files/s1_frame_2.jpg (31630 bytes)
+12-03 19:18:32.281 25821 25821 I A00000/easyrdp-conn: 11:18:32.281 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=264s|initSkip=6
+12-03 19:18:32.488 25821 25821 I A00000/easyrdp-conn: 11:18:32.488 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=198s|initSkip=5
+12-03 19:18:33.212 25821 25821 I A00000/easyrdp-conn: 11:18:33.211 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=237s|initSkip=5
+12-03 19:18:35.061 25821 25821 I A00000/easyrdp-conn: 11:18:35.060 rt1 STATS frames=2|fps=0.2|deltaSend=1|avgSendMs=8|up=10s|initSkip=3
+12-03 19:18:35.285 25821 25821 I A00000/easyrdp-conn: 11:18:35.285 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=267s|initSkip=6
+12-03 19:18:35.489 25821 25821 I A00000/easyrdp-conn: 11:18:35.489 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=201s|initSkip=5
+12-03 19:18:36.223 25821 25821 I A00000/easyrdp-conn: 11:18:36.223 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=240s|initSkip=5
+12-03 19:18:38.064 25821 25821 I A00000/easyrdp-conn: 11:18:38.064 rt1 STATS frames=2|fps=0.2|deltaSend=1|avgSendMs=8|up=13s|initSkip=3
+12-03 19:18:38.294 25821 25821 I A00000/easyrdp-conn: 11:18:38.294 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=270s|initSkip=6
+12-03 19:18:38.493 25821 25821 I A00000/easyrdp-conn: 11:18:38.493 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=204s|initSkip=5
+12-03 19:18:39.224 25821 25821 I A00000/easyrdp-conn: 11:18:39.224 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=243s|initSkip=5
+12-03 19:18:40.021 25821 25821 I A00000/easyrdp-conn: 11:18:40.020 CLIP #2 (rt1) len=89 head="【提示】远端剪贴板服务未就绪（远端 rdpclip 未响应），本会话复制粘贴不可用。可在远端任务管理器结束 rdpcli"
+12-03 19:18:40.037 25821 25821 I A00000/easyrdp-conn: 11:18:40.036 CLIP #2 -> pasteboard OK
+12-03 19:18:41.082 25821 25821 I A00000/easyrdp-conn: 11:18:41.082 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=16s|initSkip=3
+12-03 19:18:41.302 25821 25821 I A00000/easyrdp-conn: 11:18:41.302 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=273s|initSkip=6
+12-03 19:18:41.497 25821 25821 I A00000/easyrdp-conn: 11:18:41.496 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=207s|initSkip=5
+12-03 19:18:42.227 25821 25821 I A00000/easyrdp-conn: 11:18:42.227 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=246s|initSkip=5
+12-03 19:18:44.084 25821 25821 I A00000/easyrdp-conn: 11:18:44.083 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=19s|initSkip=3
+12-03 19:18:44.306 25821 25821 I A00000/easyrdp-conn: 11:18:44.304 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=276s|initSkip=6
+12-03 19:18:44.502 25821 25821 I A00000/easyrdp-conn: 11:18:44.502 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=210s|initSkip=5
+12-03 19:18:45.235 25821 25821 I A00000/easyrdp-conn: 11:18:45.235 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=249s|initSkip=5
+12-03 19:18:47.085 25821 25821 I A00000/easyrdp-conn: 11:18:47.085 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=22s|initSkip=3
+12-03 19:18:47.305 25821 25821 I A00000/easyrdp-conn: 11:18:47.305 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=279s|initSkip=6
+12-03 19:18:47.512 25821 25821 I A00000/easyrdp-conn: 11:18:47.512 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=213s|initSkip=5
+12-03 19:18:48.235 25821 25821 I A00000/easyrdp-conn: 11:18:48.235 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=252s|initSkip=5
+12-03 19:18:50.095 25821 25821 I A00000/easyrdp-conn: 11:18:50.095 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=25s|initSkip=3
+12-03 19:18:50.309 25821 25821 I A00000/easyrdp-conn: 11:18:50.309 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=282s|initSkip=6
+12-03 19:18:50.521 25821 25821 I A00000/easyrdp-conn: 11:18:50.521 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=216s|initSkip=5
+12-03 19:18:51.239 25821 25821 I A00000/easyrdp-conn: 11:18:51.239 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=255s|initSkip=5
+12-03 19:18:53.098 25821 25821 I A00000/easyrdp-conn: 11:18:53.097 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=28s|initSkip=3
+12-03 19:18:53.313 25821 25821 I A00000/easyrdp-conn: 11:18:53.313 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=285s|initSkip=6
+12-03 19:18:53.529 25821 25821 I A00000/easyrdp-conn: 11:18:53.528 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=219s|initSkip=5
+12-03 19:18:54.243 25821 25821 I A00000/easyrdp-conn: 11:18:54.243 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=258s|initSkip=5
+12-03 19:18:56.102 25821 25821 I A00000/easyrdp-conn: 11:18:56.102 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=31s|initSkip=3
+12-03 19:18:56.315 25821 25821 I A00000/easyrdp-conn: 11:18:56.315 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=288s|initSkip=6
+12-03 19:18:56.529 25821 25821 I A00000/easyrdp-conn: 11:18:56.529 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=222s|initSkip=5
+12-03 19:18:57.249 25821 25821 I A00000/easyrdp-conn: 11:18:57.249 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=261s|initSkip=5
+12-03 19:18:59.110 25821 25821 I A00000/easyrdp-conn: 11:18:59.110 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=34s|initSkip=3
+12-03 19:18:59.323 25821 25821 I A00000/easyrdp-conn: 11:18:59.323 rt2 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=8|up=291s|initSkip=6
+12-03 19:18:59.534 25821 25821 I A00000/easyrdp-conn: 11:18:59.534 rt4 STATS frames=7|fps=0.0|deltaSend=1|avgSendMs=13|up=225s|initSkip=5
+12-03 19:19:00.254 25821 25821 I A00000/easyrdp-conn: 11:19:00.254 rt3 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=264s|initSkip=5
+12-03 19:19:00.653 25821 25821 I A00000/easyrdp-conn: 11:19:00.653 saved /data/storage/el2/base/haps/entry/files/s2_frame_9.jpg (25594 bytes)
+12-03 19:19:00.781 25821 25821 I A00000/easyrdp-conn: 11:19:00.780 saved /data/storage/el2/base/haps/entry/files/s3_frame_11.jpg (25591 bytes)
+12-03 19:19:00.986 25821 25821 I A00000/easyrdp-conn: 11:19:00.986 saved /data/storage/el2/base/haps/entry/files/s4_frame_8.jpg (25600 bytes)
+12-03 19:19:02.111 25821 25821 I A00000/easyrdp-conn: 11:19:02.111 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=37s|initSkip=3
+12-03 19:19:02.326 25821 25821 I A00000/easyrdp-conn: 11:19:02.325 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=294s|initSkip=6
+12-03 19:19:02.541 25821 25821 I A00000/easyrdp-conn: 11:19:02.541 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=228s|initSkip=5
+12-03 19:19:03.261 25821 25821 I A00000/easyrdp-conn: 11:19:03.261 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=267s|initSkip=5
+12-03 19:19:05.116 25821 25821 I A00000/easyrdp-conn: 11:19:05.116 rt1 STATS frames=2|fps=0.1|deltaSend=1|avgSendMs=8|up=40s|initSkip=3
+12-03 19:19:05.331 25821 25821 I A00000/easyrdp-conn: 11:19:05.330 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=297s|initSkip=6
+12-03 19:19:05.546 25821 25821 I A00000/easyrdp-conn: 11:19:05.545 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=231s|initSkip=5
+12-03 19:19:06.266 25821 25821 I A00000/easyrdp-conn: 11:19:06.266 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=270s|initSkip=5
+12-03 19:19:08.121 25821 25821 I A00000/easyrdp-conn: 11:19:08.121 rt1 STATS frames=2|fps=0.0|deltaSend=1|avgSendMs=8|up=43s|initSkip=3
+12-03 19:19:08.335 25821 25821 I A00000/easyrdp-conn: 11:19:08.334 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=300s|initSkip=6
+12-03 19:19:08.545 25821 25821 I A00000/easyrdp-conn: 11:19:08.545 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=234s|initSkip=5
+12-03 19:19:09.269 25821 25821 I A00000/easyrdp-conn: 11:19:09.268 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=273s|initSkip=5
+12-03 19:19:11.129 25821 25821 I A00000/easyrdp-conn: 11:19:11.129 rt1 STATS frames=2|fps=0.0|deltaSend=1|avgSendMs=8|up=46s|initSkip=3
+12-03 19:19:11.336 25821 25821 I A00000/easyrdp-conn: 11:19:11.335 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=303s|initSkip=6
+12-03 19:19:11.551 25821 25821 I A00000/easyrdp-conn: 11:19:11.550 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=237s|initSkip=5
+12-03 19:19:12.270 25821 25821 I A00000/easyrdp-conn: 11:19:12.270 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=276s|initSkip=5
+12-03 19:19:14.133 25821 25821 I A00000/easyrdp-conn: 11:19:14.133 rt1 STATS frames=2|fps=0.0|deltaSend=1|avgSendMs=8|up=49s|initSkip=3
+12-03 19:19:14.343 25821 25821 I A00000/easyrdp-conn: 11:19:14.342 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=306s|initSkip=6
+12-03 19:19:14.559 25821 25821 I A00000/easyrdp-conn: 11:19:14.559 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=240s|initSkip=5
+12-03 19:19:15.272 25821 25821 I A00000/easyrdp-conn: 11:19:15.271 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=279s|initSkip=5
+12-03 19:19:17.138 25821 25821 I A00000/easyrdp-conn: 11:19:17.138 rt1 STATS frames=2|fps=0.0|deltaSend=1|avgSendMs=8|up=52s|initSkip=3
+12-03 19:19:17.344 25821 25821 I A00000/easyrdp-conn: 11:19:17.344 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=309s|initSkip=6
+12-03 19:19:17.564 25821 25821 I A00000/easyrdp-conn: 11:19:17.564 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=243s|initSkip=5
+12-03 19:19:18.277 25821 25821 I A00000/easyrdp-conn: 11:19:18.277 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=282s|initSkip=5
+12-03 19:19:20.145 25821 25821 I A00000/easyrdp-conn: 11:19:20.145 rt1 STATS frames=2|fps=0.0|deltaSend=1|avgSendMs=8|up=55s|initSkip=3
+12-03 19:19:20.350 25821 25821 I A00000/easyrdp-conn: 11:19:20.350 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=312s|initSkip=6
+12-03 19:19:20.570 25821 25821 I A00000/easyrdp-conn: 11:19:20.570 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=246s|initSkip=5
+12-03 19:19:21.286 25821 25821 I A00000/easyrdp-conn: 11:19:21.286 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=285s|initSkip=5
+12-03 19:19:23.146 25821 25821 I A00000/easyrdp-conn: 11:19:23.146 rt1 STATS frames=2|fps=0.0|deltaSend=1|avgSendMs=8|up=58s|initSkip=3
+12-03 19:19:23.358 25821 25821 I A00000/easyrdp-conn: 11:19:23.358 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=315s|initSkip=6
+12-03 19:19:23.572 25821 25821 I A00000/easyrdp-conn: 11:19:23.572 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=249s|initSkip=5
+12-03 19:19:23.765 25821 25821 I A00000/easyrdp-conn: 11:19:23.764 rt1 rdpDisconnect(manual) called
+12-03 19:19:23.766 25821 25821 I A00000/easyrdp-conn: 11:19:23.766 rt1 CLOSED user disconnect
+12-03 19:19:23.767 25821 25821 I A00000/easyrdp-conn: 11:19:23.766 rt1 INTERVALS n=1 min=10 avg=10 p95=10 max=10ms
+12-03 19:19:24.293 25821 25821 I A00000/easyrdp-conn: 11:19:24.293 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=288s|initSkip=5
+12-03 19:19:26.364 25821 25821 I A00000/easyrdp-conn: 11:19:26.364 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=318s|initSkip=6
+12-03 19:19:26.582 25821 25821 I A00000/easyrdp-conn: 11:19:26.582 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=252s|initSkip=5
+12-03 19:19:27.295 25821 25821 I A00000/easyrdp-conn: 11:19:27.295 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=291s|initSkip=5
+12-03 19:19:29.368 25821 25821 I A00000/easyrdp-conn: 11:19:29.368 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=321s|initSkip=6
+12-03 19:19:29.585 25821 25821 I A00000/easyrdp-conn: 11:19:29.585 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=255s|initSkip=5
+12-03 19:19:30.302 25821 25821 I A00000/easyrdp-conn: 11:19:30.301 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=294s|initSkip=5
+12-03 19:19:32.370 25821 25821 I A00000/easyrdp-conn: 11:19:32.370 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=324s|initSkip=6
+12-03 19:19:32.592 25821 25821 I A00000/easyrdp-conn: 11:19:32.592 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=258s|initSkip=5
+12-03 19:19:33.303 25821 25821 I A00000/easyrdp-conn: 11:19:33.303 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=297s|initSkip=5
+12-03 19:19:35.370 25821 25821 I A00000/easyrdp-conn: 11:19:35.370 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=327s|initSkip=6
+12-03 19:19:35.593 25821 25821 I A00000/easyrdp-conn: 11:19:35.593 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=261s|initSkip=5
+12-03 19:19:36.310 25821 25821 I A00000/easyrdp-conn: 11:19:36.310 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=300s|initSkip=5
+12-03 19:19:38.376 25821 25821 I A00000/easyrdp-conn: 11:19:38.375 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=330s|initSkip=6
+12-03 19:19:38.600 25821 25821 I A00000/easyrdp-conn: 11:19:38.600 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=264s|initSkip=5
+12-03 19:19:39.314 25821 25821 I A00000/easyrdp-conn: 11:19:39.314 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=303s|initSkip=5
+12-03 19:19:41.384 25821 25821 I A00000/easyrdp-conn: 11:19:41.384 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=333s|initSkip=6
+12-03 19:19:41.605 25821 25821 I A00000/easyrdp-conn: 11:19:41.605 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=267s|initSkip=5
+12-03 19:19:42.322 25821 25821 I A00000/easyrdp-conn: 11:19:42.322 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=306s|initSkip=5
+12-03 19:19:44.391 25821 25821 I A00000/easyrdp-conn: 11:19:44.391 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=336s|initSkip=6
+12-03 19:19:44.616 25821 25821 I A00000/easyrdp-conn: 11:19:44.615 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=270s|initSkip=5
+12-03 19:19:45.330 25821 25821 I A00000/easyrdp-conn: 11:19:45.330 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=309s|initSkip=5
+12-03 19:19:47.393 25821 25821 I A00000/easyrdp-conn: 11:19:47.393 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=339s|initSkip=6
+12-03 19:19:47.623 25821 25821 I A00000/easyrdp-conn: 11:19:47.623 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=273s|initSkip=5
+12-03 19:19:48.335 25821 25821 I A00000/easyrdp-conn: 11:19:48.335 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=312s|initSkip=5
+12-03 19:19:50.402 25821 25821 I A00000/easyrdp-conn: 11:19:50.402 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=342s|initSkip=6
+12-03 19:19:50.625 25821 25821 I A00000/easyrdp-conn: 11:19:50.624 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=276s|initSkip=5
+12-03 19:19:51.338 25821 25821 I A00000/easyrdp-conn: 11:19:51.338 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=315s|initSkip=5
+12-03 19:19:53.404 25821 25821 I A00000/easyrdp-conn: 11:19:53.404 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=345s|initSkip=6
+12-03 19:19:53.628 25821 25821 I A00000/easyrdp-conn: 11:19:53.628 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=279s|initSkip=5
+12-03 19:19:54.344 25821 25821 I A00000/easyrdp-conn: 11:19:54.344 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=318s|initSkip=5
+12-03 19:19:56.407 25821 25821 I A00000/easyrdp-conn: 11:19:56.407 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=348s|initSkip=6
+12-03 19:19:56.635 25821 25821 I A00000/easyrdp-conn: 11:19:56.635 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=282s|initSkip=5
+12-03 19:19:57.353 25821 25821 I A00000/easyrdp-conn: 11:19:57.352 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=321s|initSkip=5
+12-03 19:19:59.412 25821 25821 I A00000/easyrdp-conn: 11:19:59.411 rt2 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=8|up=351s|initSkip=6
+12-03 19:19:59.639 25821 25821 I A00000/easyrdp-conn: 11:19:59.638 rt4 STATS frames=8|fps=0.0|deltaSend=1|avgSendMs=13|up=285s|initSkip=5
+12-03 19:20:00.353 25821 25821 I A00000/easyrdp-conn: 11:20:00.353 rt3 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=13|up=324s|initSkip=5
+12-03 19:20:00.602 25821 25821 I A00000/easyrdp-conn: 11:20:00.602 saved /data/storage/el2/base/haps/entry/files/s2_frame_10.jpg (25580 bytes)
+12-03 19:20:00.778 25821 25821 I A00000/easyrdp-conn: 11:20:00.778 rt1 rdpConnect(1280x720) -> id=6 fromArc=false arcAttempt=0 parallel=4
+12-03 19:20:01.306 25821 25821 I A00000/easyrdp-conn: 11:20:01.305 saved /data/storage/el2/base/haps/entry/files/s3_frame_12.jpg (25582 bytes)
+12-03 19:20:01.308 25821 25821 I A00000/easyrdp-conn: 11:20:01.308 saved /data/storage/el2/base/haps/entry/files/s4_frame_9.jpg (25587 bytes)
+12-03 19:20:02.416 25821 25821 I A00000/easyrdp-conn: 11:20:02.415 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=354s|initSkip=6
+12-03 19:20:02.647 25821 25821 I A00000/easyrdp-conn: 11:20:02.647 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=288s|initSkip=5
+12-03 19:20:03.357 25821 25821 I A00000/easyrdp-conn: 11:20:03.357 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=327s|initSkip=5
+12-03 19:20:05.423 25821 25821 I A00000/easyrdp-conn: 11:20:05.423 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=357s|initSkip=6
+12-03 19:20:05.650 25821 25821 I A00000/easyrdp-conn: 11:20:05.650 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=291s|initSkip=5
+12-03 19:20:06.365 25821 25821 I A00000/easyrdp-conn: 11:20:06.365 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=330s|initSkip=5
+12-03 19:20:07.055 25821 25821 I A00000/easyrdp-conn: 11:20:07.055 saved /data/storage/el2/base/haps/entry/files/s1_frame_1.jpg (15027 bytes)
+12-03 19:20:07.056 25821 25821 I A00000/easyrdp-conn: 11:20:07.056 rt1 STATS frames=1|fps=0.2|deltaSend=1|avgSendMs=9|up=6s|initSkip=5
+12-03 19:20:07.130 25821 25821 I A00000/easyrdp-conn: 11:20:07.130 saved /data/storage/el2/base/haps/entry/files/s1_frame_2.jpg (15027 bytes)
+12-03 19:20:08.429 25821 25821 I A00000/easyrdp-conn: 11:20:08.428 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=360s|initSkip=6
+12-03 19:20:08.654 25821 25821 I A00000/easyrdp-conn: 11:20:08.654 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=294s|initSkip=5
+12-03 19:20:09.373 25821 25821 I A00000/easyrdp-conn: 11:20:09.373 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=333s|initSkip=5
+12-03 19:20:10.059 25821 25821 I A00000/easyrdp-conn: 11:20:10.059 rt1 STATS frames=7|fps=0.8|deltaSend=1|avgSendMs=9|up=9s|initSkip=5
+12-03 19:20:11.438 25821 25821 I A00000/easyrdp-conn: 11:20:11.438 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=363s|initSkip=6
+12-03 19:20:11.662 25821 25821 I A00000/easyrdp-conn: 11:20:11.661 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=297s|initSkip=5
+12-03 19:20:12.374 25821 25821 I A00000/easyrdp-conn: 11:20:12.374 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=336s|initSkip=5
+12-03 19:20:13.062 25821 25821 I A00000/easyrdp-conn: 11:20:13.062 rt1 STATS frames=7|fps=0.6|deltaSend=1|avgSendMs=9|up=12s|initSkip=5
+12-03 19:20:14.439 25821 25821 I A00000/easyrdp-conn: 11:20:14.439 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=366s|initSkip=6
+12-03 19:20:14.662 25821 25821 I A00000/easyrdp-conn: 11:20:14.662 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=300s|initSkip=5
+12-03 19:20:15.376 25821 25821 I A00000/easyrdp-conn: 11:20:15.376 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=339s|initSkip=5
+12-03 19:20:16.063 25821 25821 I A00000/easyrdp-conn: 11:20:16.063 rt1 STATS frames=7|fps=0.5|deltaSend=1|avgSendMs=9|up=15s|initSkip=5
+12-03 19:20:17.447 25821 25821 I A00000/easyrdp-conn: 11:20:17.447 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=369s|initSkip=6
+12-03 19:20:17.670 25821 25821 I A00000/easyrdp-conn: 11:20:17.669 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=303s|initSkip=5
+12-03 19:20:18.381 25821 25821 I A00000/easyrdp-conn: 11:20:18.380 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=342s|initSkip=5
+12-03 19:20:19.072 25821 25821 I A00000/easyrdp-conn: 11:20:19.072 rt1 STATS frames=7|fps=0.4|deltaSend=1|avgSendMs=9|up=18s|initSkip=5
+12-03 19:20:20.449 25821 25821 I A00000/easyrdp-conn: 11:20:20.449 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=372s|initSkip=6
+12-03 19:20:20.670 25821 25821 I A00000/easyrdp-conn: 11:20:20.670 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=306s|initSkip=5
+12-03 19:20:21.383 25821 25821 I A00000/easyrdp-conn: 11:20:21.382 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=345s|initSkip=5
+12-03 19:20:22.081 25821 25821 I A00000/easyrdp-conn: 11:20:22.081 rt1 STATS frames=7|fps=0.3|deltaSend=1|avgSendMs=9|up=21s|initSkip=5
+12-03 19:20:23.208 25821 25821 I A00000/easyrdp-conn: 11:20:23.207 saved /data/storage/el2/base/haps/entry/files/s1_frame_8.jpg (6208 bytes)
+12-03 19:20:23.459 25821 25821 I A00000/easyrdp-conn: 11:20:23.458 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=375s|initSkip=6
+12-03 19:20:23.676 25821 25821 I A00000/easyrdp-conn: 11:20:23.676 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=309s|initSkip=5
+12-03 19:20:24.388 25821 25821 I A00000/easyrdp-conn: 11:20:24.388 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=348s|initSkip=5
+12-03 19:20:25.087 25821 25821 I A00000/easyrdp-conn: 11:20:25.087 rt1 STATS frames=15|fps=0.6|deltaSend=1|avgSendMs=9|up=24s|initSkip=5
+12-03 19:20:26.468 25821 25821 I A00000/easyrdp-conn: 11:20:26.468 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=378s|initSkip=6
+12-03 19:20:26.682 25821 25821 I A00000/easyrdp-conn: 11:20:26.682 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=312s|initSkip=5
+12-03 19:20:27.392 25821 25821 I A00000/easyrdp-conn: 11:20:27.391 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=351s|initSkip=5
+12-03 19:20:28.088 25821 25821 I A00000/easyrdp-conn: 11:20:28.088 rt1 STATS frames=19|fps=0.7|deltaSend=1|avgSendMs=9|up=27s|initSkip=5
+12-03 19:20:29.471 25821 25821 I A00000/easyrdp-conn: 11:20:29.471 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=381s|initSkip=6
+12-03 19:20:29.685 25821 25821 I A00000/easyrdp-conn: 11:20:29.685 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=315s|initSkip=5
+12-03 19:20:30.399 25821 25821 I A00000/easyrdp-conn: 11:20:30.398 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=354s|initSkip=5
+12-03 19:20:31.090 25821 25821 I A00000/easyrdp-conn: 11:20:31.090 rt1 STATS frames=19|fps=0.6|deltaSend=1|avgSendMs=9|up=30s|initSkip=5
+12-03 19:20:32.475 25821 25821 I A00000/easyrdp-conn: 11:20:32.475 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=384s|initSkip=6
+12-03 19:20:32.691 25821 25821 I A00000/easyrdp-conn: 11:20:32.691 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=318s|initSkip=5
+12-03 19:20:33.403 25821 25821 I A00000/easyrdp-conn: 11:20:33.403 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=357s|initSkip=5
+12-03 19:20:34.094 25821 25821 I A00000/easyrdp-conn: 11:20:34.094 rt1 STATS frames=19|fps=0.6|deltaSend=1|avgSendMs=9|up=33s|initSkip=5
+12-03 19:20:35.485 25821 25821 I A00000/easyrdp-conn: 11:20:35.484 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=387s|initSkip=6
+12-03 19:20:35.699 25821 25821 I A00000/easyrdp-conn: 11:20:35.699 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=321s|initSkip=5
+12-03 19:20:36.405 25821 25821 I A00000/easyrdp-conn: 11:20:36.405 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=360s|initSkip=5
+12-03 19:20:37.101 25821 25821 I A00000/easyrdp-conn: 11:20:37.101 rt1 STATS frames=19|fps=0.5|deltaSend=1|avgSendMs=9|up=36s|initSkip=5
+12-03 19:20:38.489 25821 25821 I A00000/easyrdp-conn: 11:20:38.489 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=390s|initSkip=6
+12-03 19:20:38.704 25821 25821 I A00000/easyrdp-conn: 11:20:38.704 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=324s|initSkip=5
+12-03 19:20:39.409 25821 25821 I A00000/easyrdp-conn: 11:20:39.409 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=363s|initSkip=5
+12-03 19:20:40.102 25821 25821 I A00000/easyrdp-conn: 11:20:40.102 rt1 STATS frames=19|fps=0.5|deltaSend=1|avgSendMs=9|up=39s|initSkip=5
+12-03 19:20:41.496 25821 25821 I A00000/easyrdp-conn: 11:20:41.496 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=393s|initSkip=6
+12-03 19:20:41.709 25821 25821 I A00000/easyrdp-conn: 11:20:41.709 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=327s|initSkip=5
+12-03 19:20:42.411 25821 25821 I A00000/easyrdp-conn: 11:20:42.411 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=366s|initSkip=5
+12-03 19:20:42.484 25821 25821 I A00000/easyrdp-conn: 11:20:42.484 session tab -> rt2 (会话2 la.trae.show:3389 active) parallel=4
+12-03 19:20:43.104 25821 25821 I A00000/easyrdp-conn: 11:20:43.103 rt1 STATS frames=19|fps=0.4|deltaSend=1|avgSendMs=9|up=42s|initSkip=5
+12-03 19:20:44.498 25821 25821 I A00000/easyrdp-conn: 11:20:44.498 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=396s|initSkip=6
+12-03 19:20:44.721 25821 25821 I A00000/easyrdp-conn: 11:20:44.721 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=330s|initSkip=5
+12-03 19:20:45.415 25821 25821 I A00000/easyrdp-conn: 11:20:45.414 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=369s|initSkip=5
+12-03 19:20:46.108 25821 25821 I A00000/easyrdp-conn: 11:20:46.107 rt1 STATS frames=19|fps=0.4|deltaSend=1|avgSendMs=9|up=45s|initSkip=5
+12-03 19:20:47.506 25821 25821 I A00000/easyrdp-conn: 11:20:47.506 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=399s|initSkip=6
+12-03 19:20:47.730 25821 25821 I A00000/easyrdp-conn: 11:20:47.729 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=333s|initSkip=5
+12-03 19:20:48.418 25821 25821 I A00000/easyrdp-conn: 11:20:48.418 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=372s|initSkip=5
+12-03 19:20:49.113 25821 25821 I A00000/easyrdp-conn: 11:20:49.113 rt1 STATS frames=19|fps=0.4|deltaSend=1|avgSendMs=9|up=48s|initSkip=5
+12-03 19:20:50.508 25821 25821 I A00000/easyrdp-conn: 11:20:50.508 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=402s|initSkip=6
+12-03 19:20:50.737 25821 25821 I A00000/easyrdp-conn: 11:20:50.737 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=336s|initSkip=5
+12-03 19:20:51.422 25821 25821 I A00000/easyrdp-conn: 11:20:51.422 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=375s|initSkip=5
+12-03 19:20:52.121 25821 25821 I A00000/easyrdp-conn: 11:20:52.121 rt1 STATS frames=19|fps=0.4|deltaSend=1|avgSendMs=9|up=51s|initSkip=5
+12-03 19:20:53.509 25821 25821 I A00000/easyrdp-conn: 11:20:53.509 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=405s|initSkip=6
+12-03 19:20:53.741 25821 25821 I A00000/easyrdp-conn: 11:20:53.741 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=339s|initSkip=5
+12-03 19:20:54.426 25821 25821 I A00000/easyrdp-conn: 11:20:54.425 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=378s|initSkip=5
+12-03 19:20:55.134 25821 25821 I A00000/easyrdp-conn: 11:20:55.134 rt1 STATS frames=19|fps=0.3|deltaSend=1|avgSendMs=9|up=54s|initSkip=5
+12-03 19:20:55.237 25821 25821 I A00000/easyrdp-conn: 11:20:55.237 session tab -> rt3 (会话3 la.trae.show:3389 active) parallel=4
+12-03 19:20:56.514 25821 25821 I A00000/easyrdp-conn: 11:20:56.514 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=408s|initSkip=6
+12-03 19:20:56.745 25821 25821 I A00000/easyrdp-conn: 11:20:56.744 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=342s|initSkip=5
+12-03 19:20:57.429 25821 25821 I A00000/easyrdp-conn: 11:20:57.429 rt3 STATS frames=12|fps=0.0|deltaSend=1|avgSendMs=13|up=381s|initSkip=5
+12-03 19:20:57.499 25821 25821 I A00000/easyrdp-conn: 11:20:57.499 touch down raw t=(176.9,90.5) canvas=372x209 remote=1280x720
+12-03 19:20:58.003 25821 25821 I A00000/easyrdp-conn: 11:20:58.003 touch: right click remote(608,311)
+12-03 19:20:58.147 25821 25821 I A00000/easyrdp-conn: 11:20:58.144 rt1 STATS frames=19|fps=0.3|deltaSend=1|avgSendMs=9|up=57s|initSkip=5
+12-03 19:20:59.523 25821 25821 I A00000/easyrdp-conn: 11:20:59.523 rt2 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=8|up=411s|initSkip=6
+12-03 19:20:59.750 25821 25821 I A00000/easyrdp-conn: 11:20:59.749 rt4 STATS frames=9|fps=0.0|deltaSend=1|avgSendMs=13|up=345s|initSkip=5
+12-03 19:21:00.438 25821 25821 I A00000/easyrdp-conn: 11:21:00.438 rt3 STATS frames=20|fps=0.1|deltaSend=1|avgSendMs=13|up=384s|initSkip=5
+12-03 19:21:01.147 25821 25821 I A00000/easyrdp-conn: 11:21:01.146 rt1 STATS frames=19|fps=0.3|deltaSend=1|avgSendMs=9|up=60s|initSkip=5
+12-03 19:21:01.382 25821 25821 I A00000/easyrdp-conn: 11:21:01.382 saved /data/storage/el2/base/haps/entry/files/s1_frame_20.jpg (25511 bytes)
+12-03 19:21:01.567 25821 25821 I A00000/easyrdp-conn: 11:21:01.567 saved /data/storage/el2/base/haps/entry/files/s4_frame_10.jpg (25593 bytes)
+12-03 19:21:02.530 25821 25821 I A00000/easyrdp-conn: 11:21:02.530 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=414s|initSkip=6
+12-03 19:21:02.752 25821 25821 I A00000/easyrdp-conn: 11:21:02.752 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=348s|initSkip=5
+12-03 19:21:03.272 25821 25821 I A00000/easyrdp-conn: 11:21:03.272 session tab -> rt4 (会话4 la.trae.show:3389 active) parallel=4
+12-03 19:21:03.444 25821 25821 I A00000/easyrdp-conn: 11:21:03.443 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=387s|initSkip=5
+12-03 19:21:04.152 25821 25821 I A00000/easyrdp-conn: 11:21:04.152 rt1 STATS frames=20|fps=0.3|deltaSend=1|avgSendMs=9|up=63s|initSkip=5
+12-03 19:21:05.536 25821 25821 I A00000/easyrdp-conn: 11:21:05.536 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=417s|initSkip=6
+12-03 19:21:05.761 25821 25821 I A00000/easyrdp-conn: 11:21:05.761 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=351s|initSkip=5
+12-03 19:21:06.444 25821 25821 I A00000/easyrdp-conn: 11:21:06.444 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=390s|initSkip=5
+12-03 19:21:07.158 25821 25821 I A00000/easyrdp-conn: 11:21:07.158 rt1 STATS frames=20|fps=0.3|deltaSend=1|avgSendMs=9|up=66s|initSkip=5
+12-03 19:21:08.545 25821 25821 I A00000/easyrdp-conn: 11:21:08.545 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=420s|initSkip=6
+12-03 19:21:08.766 25821 25821 I A00000/easyrdp-conn: 11:21:08.766 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=354s|initSkip=5
+12-03 19:21:09.449 25821 25821 I A00000/easyrdp-conn: 11:21:09.448 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=393s|initSkip=5
+12-03 19:21:10.161 25821 25821 I A00000/easyrdp-conn: 11:21:10.161 rt1 STATS frames=20|fps=0.3|deltaSend=1|avgSendMs=9|up=69s|initSkip=5
+12-03 19:21:11.550 25821 25821 I A00000/easyrdp-conn: 11:21:11.550 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=423s|initSkip=6
+12-03 19:21:11.767 25821 25821 I A00000/easyrdp-conn: 11:21:11.767 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=357s|initSkip=5
+12-03 19:21:12.451 25821 25821 I A00000/easyrdp-conn: 11:21:12.450 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=396s|initSkip=5
+12-03 19:21:13.166 25821 25821 I A00000/easyrdp-conn: 11:21:13.165 rt1 STATS frames=20|fps=0.3|deltaSend=1|avgSendMs=9|up=72s|initSkip=5
+12-03 19:21:14.553 25821 25821 I A00000/easyrdp-conn: 11:21:14.553 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=426s|initSkip=6
+12-03 19:21:14.775 25821 25821 I A00000/easyrdp-conn: 11:21:14.775 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=360s|initSkip=5
+12-03 19:21:15.461 25821 25821 I A00000/easyrdp-conn: 11:21:15.460 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=399s|initSkip=5
+12-03 19:21:16.173 25821 25821 I A00000/easyrdp-conn: 11:21:16.173 rt1 STATS frames=20|fps=0.3|deltaSend=1|avgSendMs=9|up=75s|initSkip=5
+12-03 19:21:17.559 25821 25821 I A00000/easyrdp-conn: 11:21:17.559 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=429s|initSkip=6
+12-03 19:21:17.776 25821 25821 I A00000/easyrdp-conn: 11:21:17.776 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=363s|initSkip=5
+12-03 19:21:18.462 25821 25821 I A00000/easyrdp-conn: 11:21:18.462 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=402s|initSkip=5
+12-03 19:21:19.178 25821 25821 I A00000/easyrdp-conn: 11:21:19.178 rt1 STATS frames=20|fps=0.3|deltaSend=1|avgSendMs=9|up=78s|initSkip=5
+12-03 19:21:20.568 25821 25821 I A00000/easyrdp-conn: 11:21:20.567 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=432s|initSkip=6
+12-03 19:21:20.777 25821 25821 I A00000/easyrdp-conn: 11:21:20.777 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=366s|initSkip=5
+12-03 19:21:21.467 25821 25821 I A00000/easyrdp-conn: 11:21:21.467 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=405s|initSkip=5
+12-03 19:21:22.187 25821 25821 I A00000/easyrdp-conn: 11:21:22.187 rt1 STATS frames=20|fps=0.2|deltaSend=1|avgSendMs=9|up=81s|initSkip=5
+12-03 19:21:23.570 25821 25821 I A00000/easyrdp-conn: 11:21:23.570 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=435s|initSkip=6
+12-03 19:21:23.779 25821 25821 I A00000/easyrdp-conn: 11:21:23.778 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=369s|initSkip=5
+12-03 19:21:24.470 25821 25821 I A00000/easyrdp-conn: 11:21:24.470 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=408s|initSkip=5
+12-03 19:21:25.192 25821 25821 I A00000/easyrdp-conn: 11:21:25.192 rt1 STATS frames=20|fps=0.2|deltaSend=1|avgSendMs=9|up=84s|initSkip=5
+12-03 19:21:26.574 25821 25821 I A00000/easyrdp-conn: 11:21:26.574 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=438s|initSkip=6
+12-03 19:21:26.780 25821 25821 I A00000/easyrdp-conn: 11:21:26.780 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=372s|initSkip=5
+12-03 19:21:27.471 25821 25821 I A00000/easyrdp-conn: 11:21:27.471 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=411s|initSkip=5
+12-03 19:21:28.201 25821 25821 I A00000/easyrdp-conn: 11:21:28.201 rt1 STATS frames=20|fps=0.2|deltaSend=1|avgSendMs=9|up=87s|initSkip=5
+12-03 19:21:29.575 25821 25821 I A00000/easyrdp-conn: 11:21:29.575 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=441s|initSkip=6
+12-03 19:21:29.811 25821 25821 I A00000/easyrdp-conn: 11:21:29.810 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=375s|initSkip=5
+12-03 19:21:30.475 25821 25821 I A00000/easyrdp-conn: 11:21:30.475 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=414s|initSkip=5
+12-03 19:21:31.208 25821 25821 I A00000/easyrdp-conn: 11:21:31.208 rt1 STATS frames=20|fps=0.2|deltaSend=1|avgSendMs=9|up=90s|initSkip=5
+12-03 19:21:32.582 25821 25821 I A00000/easyrdp-conn: 11:21:32.582 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=444s|initSkip=6
+12-03 19:21:32.808 25821 25821 I A00000/easyrdp-conn: 11:21:32.807 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=378s|initSkip=5
+12-03 19:21:33.477 25821 25821 I A00000/easyrdp-conn: 11:21:33.477 rt3 STATS frames=21|fps=0.1|deltaSend=1|avgSendMs=13|up=417s|initSkip=5
+12-03 19:21:34.211 25821 25821 I A00000/easyrdp-conn: 11:21:34.211 rt1 STATS frames=20|fps=0.2|deltaSend=1|avgSendMs=9|up=93s|initSkip=5
+12-03 19:21:35.586 25821 25821 I A00000/easyrdp-conn: 11:21:35.586 rt2 STATS frames=11|fps=0.0|deltaSend=1|avgSendMs=8|up=447s|initSkip=6
+12-03 19:21:35.813 25821 25821 I A00000/easyrdp-conn: 11:21:35.813 rt4 STATS frames=10|fps=0.0|deltaSend=1|avgSendMs=13|up=381s|initSkip=5
